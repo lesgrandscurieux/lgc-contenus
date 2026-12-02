@@ -1,0 +1,125 @@
+{
+  "id": "epictete-tourments",
+  "revision": 1,
+  "date": "2027-01-31",
+  "rubrique": "Philosophie",
+  "accroche": "Qu'est-ce qui vous tourmente vraiment ?",
+  "phraseBravo": "Si ce concept vous a plu, c'est votre jugement. Épictète approuve.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Qu'est-ce qui vous ==tourmente== vraiment ?",
+      "image": "images/epictete-tourments.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Une tornade bleue à l'aquarelle emporte des feuilles roses et des brindilles",
+      "bandeau": "Une leçon d'Épictète"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · La phrase",
+      "titre": "Nos ==jugements==, pas les choses",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "« Ce qui tourmente les hommes, ce n'est pas la réalité mais les jugements qu'ils portent sur elle. »"
+        },
+        {
+          "type": "texte",
+          "texte": "C'est l'une des idées clés du ==Manuel d'Épictète==, philosophe ==stoïcien== né vers l'an 50. Ce qui nous fait souffrir, ce n'est pas l'événement lui-même, mais ==ce que nous en pensons==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "2 · Un exemple",
+      "titre": "Le même ==événement==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "L'événement",
+              "texte": "Il pleut le jour de votre pique-nique.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "Premier jugement",
+              "texte": "« Ma journée est gâchée. » Résultat : de la contrariété.",
+              "icone": "oeil"
+            },
+            {
+              "titre": "Second jugement",
+              "texte": "« Ce sera pour une autre fois. » Résultat : du calme.",
+              "icone": "sourire"
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "texte": "La pluie est la même ; seul le jugement change."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · La conséquence",
+      "titre": "N'accuser ==personne==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Quand quelque chose nous chagrine, à qui la faute ?"
+        },
+        {
+          "type": "texte",
+          "texte": "Pour Épictète, ==ni aux autres ni aux événements== : à nos propres opinions. C'est exigeant, mais libérant : si notre trouble vient de nos jugements, ==nous pouvons agir dessus==, car nos jugements, eux, ==dépendent de nous==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · Le but",
+      "titre": "Viser le ==calme==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Les stoïciens cherchent l'ataraxie : l'absence de trouble."
+        },
+        {
+          "type": "texte",
+          "texte": "L'école fondée par ==Zénon de Kition== enseigne à ==vivre en harmonie avec la nature== et à accepter sa place dans l'univers. Pour Épictète, c'est donc sur ==notre jugement== que doit porter toute notre attention, plutôt que sur le corps."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Le livre",
+      "titre": "Un manuel ==de poche==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Épictète, comme Socrate, n'a rien écrit."
+        },
+        {
+          "type": "texte",
+          "texte": "Son disciple ==Arrien== a noté ses cours, puis en a tiré un condensé : ==le Manuel==, 53 chapitres, environ 25 pages. Un peu plus tard, l'empereur ==Marc Aurèle== lira lui aussi les notes de ses cours."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Pour Épictète, ce qui nous tourmente, ce n'est pas la réalité mais les jugements que nous portons sur elle. Et nos jugements, eux, dépendent de nous.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/epictete-le-manuel/"
+      }
+    }
+  ]
+}

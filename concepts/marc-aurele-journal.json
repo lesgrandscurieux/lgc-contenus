@@ -1,0 +1,126 @@
+{
+  "id": "marc-aurele-journal",
+  "revision": 1,
+  "date": "2027-01-26",
+  "rubrique": "Philosophie",
+  "accroche": "Pourquoi un empereur romain tenait-il un journal intime ?",
+  "phraseBravo": "Vous venez de lire le journal intime d'un empereur. Il ne vous en voudra pas : il était stoïcien.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Pourquoi un empereur romain tenait-il un ==journal intime== ?",
+      "image": "images/marc-aurele-journal.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Buste en marbre de l'empereur Marc Aurèle, à côté d'un petit carnet jaune marqué « Diary »",
+      "bandeau": "Les Pensées pour moi-même de Marc Aurèle"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · L'empereur philosophe",
+      "titre": "Un stoïcien ==sur le trône==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Marc Aurèle (121-180) est empereur romain… et philosophe."
+        },
+        {
+          "type": "texte",
+          "texte": "Il étudie la philosophie dès l'enfance et choisit très jeune de régler sa conduite sur ==le stoïcisme==, l'école de Zénon : vivre ==en accord avec la nature et la raison== pour atteindre la sagesse. Mais son règne est marqué par ==la guerre== et l'instabilité."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · Des notes pour lui seul",
+      "titre": "Pas écrit pour ==être lu==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Marc Aurèle n'a jamais voulu publier ses Pensées."
+        },
+        {
+          "type": "texte",
+          "texte": "Il les écrit vers 170-180, ==en partie pendant ses campagnes militaires==. Ce sont des notes pour s'exercer, pas un livre. Selon l'hypothèse la plus courante, d'autres ont retrouvé ces liasses ==après sa mort== et les ont recopiées."
+        },
+        {
+          "type": "citation",
+          "texte": "Les manuscrits portent seulement la mention « À lui-même ». « Pensées pour moi-même » est un titre de traducteur.",
+          "taille": "petite"
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "3 · Un drôle de livre",
+      "titre": "Un carnet ==d'exercices==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "",
+              "texte": "Écrit en grec, la langue de la philosophie, et non en latin.",
+              "icone": "boite"
+            },
+            {
+              "titre": "",
+              "texte": "Douze livres de courtes réflexions, sans plan d'ensemble.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "",
+              "texte": "Le livre I remercie ceux qui l'ont formé, de sa famille à ses maîtres.",
+              "icone": "coeur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · Hasard ou destin ?",
+      "titre": "Ce qui devait ==arriver==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Pour les stoïciens, il n'y a pas de hasard."
+        },
+        {
+          "type": "texte",
+          "texte": "Chaque événement est la conséquence ==d'une cause antérieure==, elle-même conséquence d'une autre. Regretter que les choses aient pu se passer autrement nourrit la tristesse. Les voir comme ==inévitables== aide à les accepter."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Le but",
+      "titre": "Ne plus être ==troublé==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Tout le livre vise un seul but : la sérénité."
+        },
+        {
+          "type": "texte",
+          "texte": "Marc Aurèle cherche ==l'ataraxie==, l'absence de trouble. Pour lui, le sage voit le monde comme ==un grand Tout harmonieux== dont il fait partie. Ce qui compte n'est pas l'événement, mais ==le regard qu'on porte sur lui==."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Les Pensées pour moi-même sont le carnet d'exercices d'un empereur stoïcien, écrit pour lui seul, souvent sur le front.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/marc-aurele/"
+      }
+    }
+  ]
+}

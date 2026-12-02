@@ -63,6 +63,69 @@
       "accroche": "Pourquoi connaît-on si peu de femmes scientifiques ?",
       "image": "images/femmes-scientifiques.webp",
       "imageRatio": 1.5
+    },
+    {
+      "id": "sirene-pompiers",
+      "revision": 1,
+      "date": "2027-01-25",
+      "rubrique": "Sciences",
+      "accroche": "Pourquoi la sirène des pompiers change-t-elle de son quand elle passe ?",
+      "image": "images/sirene-pompiers.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "marc-aurele-journal",
+      "revision": 1,
+      "date": "2027-01-26",
+      "rubrique": "Philosophie",
+      "accroche": "Pourquoi un empereur romain tenait-il un journal intime ?",
+      "image": "images/marc-aurele-journal.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "avion-voler",
+      "revision": 1,
+      "date": "2027-01-27",
+      "rubrique": "Sciences",
+      "accroche": "Comment un avion de plusieurs dizaines de tonnes peut-il voler ?",
+      "image": "images/avion-voler.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "reve-descartes",
+      "revision": 1,
+      "date": "2027-01-28",
+      "rubrique": "Philosophie",
+      "accroche": "Et si vous étiez en train de rêver, là, maintenant ?",
+      "image": "images/reve-descartes.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "horla-folie",
+      "revision": 1,
+      "date": "2027-01-29",
+      "rubrique": "Littérature",
+      "accroche": "Le Horla existe-t-il… ou le narrateur devient-il fou ?",
+      "image": "images/horla-folie.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "perle-huitre",
+      "revision": 1,
+      "date": "2027-01-30",
+      "rubrique": "Sciences",
+      "accroche": "Une perle naît-elle vraiment d'un grain de sable ?",
+      "image": "images/perle-huitre.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "epictete-tourments",
+      "revision": 1,
+      "date": "2027-01-31",
+      "rubrique": "Philosophie",
+      "accroche": "Qu'est-ce qui vous tourmente vraiment ?",
+      "image": "images/epictete-tourments.webp",
+      "imageRatio": 1.5
     }
   ]
 }

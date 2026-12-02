@@ -1,0 +1,126 @@
+{
+  "id": "reve-descartes",
+  "revision": 1,
+  "date": "2027-01-28",
+  "rubrique": "Philosophie",
+  "accroche": "Et si vous étiez en train de rêver, là, maintenant ?",
+  "phraseBravo": "Bonne nouvelle : vous ne rêviez pas. Enfin, a priori.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Et si vous étiez en train de ==rêver==, là, maintenant ?",
+      "image": "images/reve-descartes.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Un chaton tigré endormi sur un coussin, sous un croissant de lune et des étoiles",
+      "bandeau": "Le doute méthodique de Descartes"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Le projet",
+      "titre": "Tout reprendre ==à zéro==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Descartes (1596-1650) veut une vérité absolument certaine."
+        },
+        {
+          "type": "texte",
+          "texte": "Plutôt que de vérifier ses connaissances une à une, il s'attaque à ==leurs fondements==. Sa méthode : tenir ==provisoirement pour faux== tout ce dont on peut douter. C'est ==le doute méthodique==, exposé en 1637 dans le Discours de la méthode."
+        },
+        {
+          "type": "citation",
+          "texte": "Il est né à La Haye-en-Touraine, une ville aujourd'hui rebaptisée… Descartes.",
+          "taille": "petite"
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · Les sens",
+      "titre": "Nos yeux nous ==trompent==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Plongez un stylo dans un verre d'eau : il paraît cassé."
+        },
+        {
+          "type": "texte",
+          "texte": "Il ne l'est pas : c'est un effet de la lumière. Si nos sens peuvent nous tromper ==une fois==, on ne peut pas s'y fier ==absolument==. Descartes tient donc leurs témoignages pour ==incertains==. Mais une chose semble sûre : ==mon corps==, qui voit."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Le rêve",
+      "titre": "Êtes-vous ==éveillé== ?",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En rêve, nous croyons à tout, même à l'improbable."
+        },
+        {
+          "type": "texte",
+          "texte": "Un rêve peut être ==assez convaincant== pour qu'on y croie tant qu'il dure. Comment être sûr, alors, de ne pas rêver en ce moment ? Si je ne peux pas en être certain, je peux douter de ==mon corps==, et même de ==l'existence du monde==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "4 · Ce qui résiste",
+      "titre": "Les idées ==simples==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "Douteux",
+              "texte": "Les choses composées, comme une main, un corps, le monde.",
+              "icone": "oeil"
+            },
+            {
+              "titre": "Plus solide",
+              "texte": "Leurs éléments simples, la forme, le nombre, la grandeur.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "Rêve ou pas, 2 + 3 font 5",
+              "texte": "La géométrie et l'arithmétique semblent tenir.",
+              "icone": "boite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Un doute choisi",
+      "titre": "Douter ==pour== savoir",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Descartes ne doute pas par goût du doute."
+        },
+        {
+          "type": "texte",
+          "texte": "Son doute est ==volontaire== : il le choisit. Il est ==méthodique== : rigoureux et maîtrisé. Et il est ==provisoire== : c'est un moyen de trouver une vérité certaine, pas un but. Descartes va d'ailleurs le pousser ==encore plus loin==."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Un rêve peut sembler parfaitement réel : on ne peut donc pas être certain de ne pas rêver, et Descartes en conclut qu'il faut douter du corps et du monde.",
+      "complement": "Ce doute n'est pas une fin, mais une méthode pour trouver une vérité certaine.",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/descartes-doute-methodique/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "sirene-pompiers",
+  "revision": 1,
+  "date": "2027-01-25",
+  "rubrique": "Sciences",
+  "accroche": "Pourquoi la sirène des pompiers change-t-elle de son quand elle passe ?",
+  "phraseBravo": "Vous ne pourrez plus entendre une ambulance passer sans penser à Doppler. Désolés.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Pourquoi la ==sirène== des pompiers change-t-elle de son quand elle passe ?",
+      "image": "images/sirene-pompiers.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Une onde sonore blanche traverse des cercles concentriques bleus, roses et orangés",
+      "bandeau": "L'effet Doppler"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Le son, une onde",
+      "titre": "Aigu ou ==grave==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Le son voyage dans l'air comme des vagues."
+        },
+        {
+          "type": "texte",
+          "texte": "Quand ces vagues sont ==courtes et serrées==, la fréquence est élevée : on entend un son ==aigu==. Quand elles sont ==plus espacées==, la fréquence baisse : le son devient ==grave==. C'est cette fréquence qui va changer."
+        },
+        {
+          "type": "citation",
+          "texte": "L'effet porte le nom du physicien autrichien Christian Doppler, qui l'a décrit en 1842.",
+          "taille": "petite"
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "2 · Le camion passe",
+      "titre": "Des ondes ==tassées==, puis étirées",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "Le camion approche",
+              "texte": "Ses ondes se tassent devant lui. Le son est plus aigu.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "Il vous dépasse",
+              "texte": "Ses ondes s'étirent derrière lui. Le son devient plus grave.",
+              "icone": "oeil"
+            },
+            {
+              "titre": "",
+              "texte": "La sirène, elle, n'a jamais changé de note.",
+              "icone": "coeur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Une image pour comprendre",
+      "titre": "Des balles ==depuis un train==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Un ami vous lance une balle toutes les dix secondes, depuis un train."
+        },
+        {
+          "type": "texte",
+          "texte": "Quand le train ==approche==, chaque balle a moins de chemin à faire : elles vous arrivent ==plus rapprochées==. Une fois le train passé, elles arrivent ==plus espacées==. Pour le son, c'est pareil : l'écart entre deux ondes reçues change."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · Une idée reçue",
+      "titre": "Un son qui ==monte== ?",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "On croit entendre la sirène devenir de plus en plus aiguë."
+        },
+        {
+          "type": "texte",
+          "texte": "En réalité, tant que le camion roule vers vous à vitesse constante, la note reste ==la même==, juste un peu plus aiguë que la vraie. Elle baisse ==d'un coup== quand il passe. L'impression de montée vient du ==volume== qui augmente : c'est « l'illusion Doppler »."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · À quoi ça sert",
+      "titre": "Du radar à l'==hôpital==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Mesurer un changement de fréquence, c'est mesurer une vitesse."
+        },
+        {
+          "type": "texte",
+          "texte": "Les ==radars routiers== envoient une onde qui rebondit sur la voiture : l'écart de fréquence donne sa vitesse. L'==écho-doppler== mesure la vitesse du sang dans les vaisseaux. Le même principe sert en ==météo==, et même pour surveiller les ==volcans==."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Une sirène qui approche paraît plus aiguë, puis plus grave une fois passée : ses ondes se tassent, puis s'étirent.",
+      "complement": "C'est l'effet Doppler, qui sert à mesurer des vitesses.",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/effet-doppler/"
+      }
+    }
+  ]
+}

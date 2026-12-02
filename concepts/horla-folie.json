@@ -1,0 +1,109 @@
+{
+  "id": "horla-folie",
+  "revision": 1,
+  "date": "2027-01-29",
+  "rubrique": "Littérature",
+  "accroche": "Le Horla existe-t-il… ou le narrateur devient-il fou ?",
+  "phraseBravo": "Avez-vous vérifié votre carafe d'eau ce matin ?",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Le ==Horla== existe-t-il… ou le narrateur devient-il fou ?",
+      "image": "images/horla-folie.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Une main inquiétante se tend vers la silhouette floue d'un homme dans la pénombre",
+      "bandeau": "La nouvelle de Maupassant (1887)"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · L'histoire",
+      "titre": "Un être ==invisible==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Près de Rouen, un homme tient son journal, du 8 mai au 10 septembre."
+        },
+        {
+          "type": "texte",
+          "texte": "Il souffre de fièvre et de cauchemars. Puis des choses étranges arrivent : ==l'eau de sa carafe disparaît== la nuit, une rose est cueillie ==par une main invisible==. Il se persuade qu'un être, ==le Horla==, s'est installé chez lui et le domine."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · La forme",
+      "titre": "Un journal ==intime==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Nous ne savons que ce que le narrateur écrit."
+        },
+        {
+          "type": "texte",
+          "texte": "La forme du journal renforce ==le réalisme== : des dates, des faits notés jour après jour. Mais elle nous enferme aussi ==dans sa tête==, sans aucun point de vue extérieur. Impossible de vérifier ce qu'il raconte."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Le doute",
+      "titre": "« Mais est-ce ==moi== ? »",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "« Je deviens fou. On a encore bu toute ma carafe cette nuit ; – ou plutôt, je l'ai bue ! »"
+        },
+        {
+          "type": "texte",
+          "texte": "Le narrateur hésite entre ==« on »== et ==« je »==. Est-ce l'intrus qui boit… ou lui-même, sans s'en souvenir ? La frontière entre lui et le Horla ==se brouille==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · La fin",
+      "titre": "Brûler la ==maison==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Pour tuer le Horla, il met le feu à sa propre maison."
+        },
+        {
+          "type": "texte",
+          "texte": "Ses domestiques périssent dans l'incendie. Mais il doute que le Horla soit mort, et la nouvelle s'achève sur une idée terrible : la seule issue serait ==sa propre mort==. Le texte ne dit jamais ==qui avait raison==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · L'auteur",
+      "titre": "Un double de ==Maupassant== ?",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Maupassant connaissait la peur de devenir fou."
+        },
+        {
+          "type": "texte",
+          "texte": "Atteint de ==la syphilis==, il voit son état psychique se dégrader, et son frère Hervé sera interné en 1889. Mais en 1887, il n'est ==pas fou== : il ne sera interné ==qu'en 1892==."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Le Horla ne tranche jamais : le journal intime nous enferme dans la tête du narrateur, et l'on ne sait pas si l'être invisible existe ou s'il devient fou.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/le-horla-maupassant/"
+      }
+    }
+  ]
+}

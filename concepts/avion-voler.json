@@ -1,0 +1,126 @@
+{
+  "id": "avion-voler",
+  "revision": 1,
+  "date": "2027-01-27",
+  "rubrique": "Sciences",
+  "accroche": "Comment un avion de plusieurs dizaines de tonnes peut-il voler ?",
+  "phraseBravo": "Au prochain décollage, vous saurez exactement pourquoi vous ne tombez pas.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Comment un avion de plusieurs dizaines de ==tonnes== peut-il voler ?",
+      "image": "images/avion-voler.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Un avion de ligne vu de face, en vol devant un nuage bleu à l'aquarelle",
+      "bandeau": "La portance expliquée simplement"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Deux forces",
+      "titre": "Le poids ==contre== la portance",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En vol, le poids de l'avion l'attire vers le bas."
+        },
+        {
+          "type": "texte",
+          "texte": "Pour qu'il ne tombe pas, une force doit le pousser ==vers le haut== : c'est ==la portance==. Elle ne vient pas des moteurs, mais de la façon dont ==l'air s'écoule autour des ailes==."
+        },
+        {
+          "type": "citation",
+          "texte": "Un Airbus A380 peut peser jusqu'à 575 tonnes au décollage.",
+          "taille": "petite"
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "2 · L'aile",
+      "titre": "Inclinée et ==bombée==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "Inclinée",
+              "texte": "L'aile attaque l'air avec un petit angle, l'angle d'incidence.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "Bombée",
+              "texte": "Son profil est légèrement arrondi.",
+              "icone": "sourire"
+            },
+            {
+              "titre": "Résultat",
+              "texte": "L'air ne s'écoule pas de la même façon au-dessus et en dessous.",
+              "icone": "oeil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Le principe de Bernoulli",
+      "titre": "Plus vite, ==moins== de pression",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Au-dessus de l'aile, l'air file plus vite qu'en dessous."
+        },
+        {
+          "type": "texte",
+          "texte": "Or, selon ==le principe de Bernoulli==, quand l'air accélère, ==sa pression baisse==. Au-dessus de l'aile, on a donc une légère ==dépression== ; en dessous, une légère ==surpression==. Cette différence pousse l'aile vers le haut."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · Une surprise",
+      "titre": "L'aile est ==aspirée==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Ce n'est pas surtout l'air du dessous qui porte l'avion."
+        },
+        {
+          "type": "texte",
+          "texte": "La dépression au-dessus de l'aile fournit ==environ les deux tiers== de la portance. L'aile est donc davantage ==aspirée vers le haut== que poussée par en dessous. Le dessus de l'aile fait l'essentiel du travail."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Newton aussi",
+      "titre": "L'air poussé ==vers le bas==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Il existe une deuxième façon de raconter la même histoire."
+        },
+        {
+          "type": "texte",
+          "texte": "En passant, l'aile ==dévie l'air vers le bas==. Par action-réaction, l'air pousse l'aile ==vers le haut== : c'est l'explication « Newton ». Selon la NASA, elle décrit ==le même phénomène== que Bernoulli, vu sous un autre angle."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Un avion vole grâce à la portance : l'aile inclinée fait passer l'air plus vite au-dessus, où la pression baisse, et cette différence de pression la pousse vers le haut.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/comment-les-avions-volent/"
+      }
+    }
+  ]
+}
