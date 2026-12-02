@@ -129,7 +129,7 @@
     },
     {
       "id": "vide-vraiment-vide",
-      "revision": 1,
+      "revision": 2,
       "date": "2027-02-01",
       "rubrique": "Sciences",
       "accroche": "Le vide est-il vraiment vide ?",
@@ -251,6 +251,51 @@
       "rubrique": "Philosophie",
       "accroche": "Comment Marc Aurèle se préparait-il à supporter les autres ?",
       "image": "images/marc-aurele-autres.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "terre-en-un-jour",
+      "revision": 1,
+      "date": "2027-02-15",
+      "rubrique": "Sciences",
+      "accroche": "Si l'histoire de la Terre tenait en une journée, à quelle heure apparaîtrait l'humain ?",
+      "image": "images/terre-en-un-jour.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "pari-pascal",
+      "revision": 1,
+      "date": "2027-02-16",
+      "rubrique": "Philosophie",
+      "accroche": "Croire en Dieu, est-ce un bon pari ?",
+      "image": "images/pari-pascal.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "trompettistes-train",
+      "revision": 1,
+      "date": "2027-02-17",
+      "rubrique": "Sciences",
+      "accroche": "Pourquoi un savant a-t-il fait jouer des trompettistes dans un train ?",
+      "image": "images/trompettistes-train.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "malin-genie",
+      "revision": 1,
+      "date": "2027-02-18",
+      "rubrique": "Philosophie",
+      "accroche": "Qu'est-ce que le « malin génie » de Descartes ?",
+      "image": "images/malin-genie.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "cafe-eveil",
+      "revision": 1,
+      "date": "2027-02-20",
+      "rubrique": "Sciences",
+      "accroche": "Pourquoi le café nous tient-il éveillés ?",
+      "image": "images/cafe-eveil.webp",
       "imageRatio": 1.5
     }
   ]

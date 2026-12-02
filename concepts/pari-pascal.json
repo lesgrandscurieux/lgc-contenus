@@ -1,0 +1,120 @@
+{
+  "id": "pari-pascal",
+  "revision": 1,
+  "date": "2027-02-16",
+  "rubrique": "Philosophie",
+  "accroche": "Croire en Dieu, est-ce un bon pari ?",
+  "phraseBravo": "Pari gagné : vous avez lu jusqu'au bout.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Croire en Dieu, est-ce un bon ==pari== ?",
+      "image": "images/pari-pascal.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Deux dés lancés en l'air, sur un fond aquarellé rose",
+      "bandeau": "Le pari de Pascal"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · L'auteur",
+      "titre": "Un savant ==croyant==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Blaise Pascal (1623-1662) est mathématicien, physicien… et philosophe."
+        },
+        {
+          "type": "texte",
+          "texte": "Il a étudié ==la pression atmosphérique== et le vide. Mais il est aussi profondément ==chrétien==. Le pari vient de ses ==Pensées==, des notes pour défendre le christianisme, publiées ==après sa mort==, en 1670."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · Le point de départ",
+      "titre": "Pile ou ==face==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "« Dieu est, ou il n'est pas. »"
+        },
+        {
+          "type": "texte",
+          "texte": "Pour Pascal, ==la raison ne peut pas trancher== : aucun argument ne fait pencher d'un côté plutôt que de l'autre. Chaque hypothèse a donc ==une chance sur deux==, comme à ==pile ou face==. Reste à choisir sur quoi miser."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "3 · Les gains et les pertes",
+      "titre": "Quatre ==cas==",
+      "blocs": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            {
+              "titre": "Je parie que Dieu existe",
+              "lignes": [
+                "S'il existe, je gagne une éternité de bonheur.",
+                "S'il n'existe pas, j'ai seulement suivi une morale religieuse pour rien."
+              ]
+            },
+            {
+              "titre": "Je parie qu'il n'existe pas",
+              "lignes": [
+                "S'il existe, je perds une éternité de bonheur.",
+                "S'il n'existe pas, j'ai vécu comme je le voulais, sans plus."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · Le calcul",
+      "titre": "Risquer peu, gagner ==l'infini==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "« Si vous gagnez, vous gagnez tout ; si vous perdez, vous ne perdez rien. »"
+        },
+        {
+          "type": "texte",
+          "texte": "D'un côté, une perte ==limitée== ; de l'autre, un gain ==infini==. Pour Pascal, le choix est vite fait : il est ==plus raisonnable== de parier que Dieu existe, et de vivre en conséquence."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Ce que ce n'est pas",
+      "titre": "Pas une ==preuve==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Le pari ne démontre pas que Dieu existe."
+        },
+        {
+          "type": "texte",
+          "texte": "Il montre seulement qu'il est ==raisonnable de vivre comme si Dieu existait==. Et ce que l'on « perd » n'est pas grand-chose, dit Pascal : on sera ==fidèle, honnête, humble, bienfaisant==, simplement privé des plaisirs et de la gloire."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Pour Pascal, parier sur Dieu, c'est risquer peu, une vie plus sage, pour gagner l'infini, une éternité de bonheur. C'est donc le pari le plus raisonnable.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/pari-pascal/"
+      }
+    }
+  ]
+}

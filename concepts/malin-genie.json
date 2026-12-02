@@ -1,0 +1,125 @@
+{
+  "id": "malin-genie",
+  "revision": 1,
+  "date": "2027-02-18",
+  "rubrique": "Philosophie",
+  "accroche": "Qu'est-ce que le « malin génie » de Descartes ?",
+  "phraseBravo": "Rassurez-vous : aucun malin génie n'a modifié ce texte. Enfin, a priori.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Qu'est-ce que le « ==malin génie== » de Descartes ?",
+      "image": "images/malin-genie.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Portrait de Descartes en noir et blanc sur un fond rouge, avec un point d'interrogation qui sort de sa tête",
+      "bandeau": "Le doute poussé jusqu'au bout"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Le doute méthodique",
+      "titre": "Douter de ==tout==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Au XVIIe siècle, le philosophe René Descartes cherche une vérité absolument certaine."
+        },
+        {
+          "type": "texte",
+          "texte": "Sa méthode : tenir pour faux, ==provisoirement==, tout ce dont on peut douter. D'abord ==les sens==, qui peuvent nous tromper. Puis ==le monde lui-même== : et si nous étions en train de ==rêver== ? Ce qui résistera à ce doute sera ==vraiment sûr==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · Ce qui résiste",
+      "titre": "Les maths ==résistent==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Rêve ou pas, 2 + 3 font toujours 5."
+        },
+        {
+          "type": "texte",
+          "texte": "Qu'on dorme ou qu'on soit éveillé, un calcul juste reste juste. Descartes pense donc tenir quelque chose de sûr : ==les mathématiques==. Mais il va pousser le doute ==encore plus loin==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Un Dieu trompeur ?",
+      "titre": "Et si ==même== les maths mentaient ?",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Un Dieu tout-puissant aurait pu faire en sorte que je me trompe, même en additionnant 2 et 3."
+        },
+        {
+          "type": "texte",
+          "texte": "On dira que Dieu est bon, et qu'il ne ferait pas ça. Mais Descartes remarque que ==nous nous trompons parfois==. Si Dieu permet que l'on se trompe de temps en temps, pourquoi pas ==tout le temps== ?"
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "4 · L'outil",
+      "titre": "Le ==malin génie==",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Douter de tout est difficile à tenir : les anciennes certitudes reviennent sans cesse. Descartes s'invente un outil."
+        },
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "Une fiction",
+              "texte": "Un être puissant et rusé qui chercherait à me tromper en tout.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "Pas besoin qu'il existe",
+              "texte": "Sa simple possibilité suffit à menacer chaque certitude.",
+              "icone": "oeil"
+            },
+            {
+              "titre": "",
+              "texte": "Face à chaque idée, Descartes se demande : le malin génie pourrait-il me tromper là-dessus ?",
+              "icone": "boite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Un doute exagéré",
+      "titre": "Un doute ==hyperbolique==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Descartes exagère volontairement son doute."
+        },
+        {
+          "type": "texte",
+          "texte": "Il traite ==comme faux== tout ce qui est seulement ==incertain==, même les mathématiques. On parle de ==doute hyperbolique==, c'est-à-dire exagéré. Le but : voir si ==une seule chose== résiste à ce doute absolu. Et il va la trouver."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Le malin génie est une fiction de Descartes : un être rusé qui chercherait à nous tromper en tout, même en mathématiques, pour pousser le doute jusqu'au bout.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/descartes-doute-methodique/"
+      }
+    }
+  ]
+}

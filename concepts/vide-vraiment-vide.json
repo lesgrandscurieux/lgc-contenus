@@ -1,6 +1,6 @@
 {
   "id": "vide-vraiment-vide",
-  "revision": 1,
+  "revision": 2,
   "date": "2027-02-01",
   "rubrique": "Sciences",
   "accroche": "Le vide est-il vraiment vide ?",
@@ -41,10 +41,17 @@
           "type": "tableau",
           "colonnes": [
             {
-              "titre": "",
+              "titre": "Démocrite (Ve-IVe siècle av. J.-C.)",
               "lignes": [
-                "**Démocrite (Ve-IVe siècle av. J.-C.)** : le monde est fait de minuscules grains, les atomes, et de vide entre eux. Sans ce vide, les atomes n'auraient pas de place pour bouger.",
-                "**Aristote (IVe siècle av. J.-C.)** : le vide, c'est « ce qui n'est pas » : il ne peut donc pas exister. Tout espace est forcément rempli de quelque chose."
+                "Le monde est fait de minuscules grains, les atomes, et de vide entre eux.",
+                "Sans ce vide, les atomes n'auraient pas de place pour bouger."
+              ]
+            },
+            {
+              "titre": "Aristote (IVe siècle av. J.-C.)",
+              "lignes": [
+                "Le vide, c'est « ce qui n'est pas » : il ne peut donc pas exister.",
+                "Tout espace est forcément rempli de quelque chose."
               ]
             }
           ]

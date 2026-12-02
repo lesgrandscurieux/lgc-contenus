@@ -1,0 +1,94 @@
+{
+  "id": "cafe-eveil",
+  "revision": 1,
+  "date": "2027-02-20",
+  "rubrique": "Sciences",
+  "accroche": "Pourquoi le café nous tient-il éveillés ?",
+  "phraseBravo": "Vous êtes bien réveillé ? Ce n'est peut-être pas grâce à nous.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Pourquoi le ==café== nous tient-il éveillés ?",
+      "image": "images/cafe-eveil.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Une tasse de café fumante vue de dessus, entourée de grains de café",
+      "bandeau": "Le tour de passe-passe de la caféine"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Le trajet",
+      "titre": "Direction le ==cerveau==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Café ou thé, c'est la même molécule : la théine, c'est de la caféine."
+        },
+        {
+          "type": "texte",
+          "texte": "Absorbée par ==l'intestin==, elle passe très vite dans le sang et atteint ==le cerveau en moins d'une heure==. Là, elle va jouer un drôle de tour à ==une autre molécule==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "2 · Le mécanisme",
+      "titre": "Une place ==volée==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "",
+              "texte": "Toute la journée, l'adénosine s'accumule dans le cerveau : elle signale la fatigue.",
+              "icone": "lune"
+            },
+            {
+              "titre": "",
+              "texte": "La caféine lui ressemble beaucoup : elle prend sa place sur les « serrures » des neurones, là où l'adénosine devait se fixer.",
+              "icone": "boite"
+            },
+            {
+              "titre": "",
+              "texte": "Le signal de fatigue n'est plus reçu : on reste éveillé, plus attentif.",
+              "icone": "oeil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Le piège",
+      "titre": "Une fatigue ==masquée==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "La caféine ne chasse pas la fatigue : elle la cache."
+        },
+        {
+          "type": "texte",
+          "texte": "Et elle reste ==longtemps== dans l'organisme : il faut en moyenne ==5 heures== pour en éliminer ==la moitié==. De quoi y réfléchir avant ==le café de 16 h==, si l'on veut bien dormir le soir."
+        },
+        {
+          "type": "citation",
+          "texte": "Ce blocage favorise aussi la libération d'adrénaline : le cœur peut s'accélérer.",
+          "taille": "petite"
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "La caféine prend la place de l'adénosine, la molécule qui signale la fatigue : elle ne chasse pas la fatigue, elle la cache.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/pourquoi-la-cafeine-nous-tient-elle-eveilles/"
+      }
+    }
+  ]
+}

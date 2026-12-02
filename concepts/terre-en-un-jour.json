@@ -1,0 +1,139 @@
+{
+  "id": "terre-en-un-jour",
+  "revision": 1,
+  "date": "2027-02-15",
+  "rubrique": "Sciences",
+  "accroche": "Si l'histoire de la Terre tenait en une journée, à quelle heure apparaîtrait l'humain ?",
+  "phraseBravo": "Vous avez lu ce concept en trois minutes. À l'échelle de la Terre, ce n'est même pas un battement de cils.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Si l'histoire de la Terre tenait en une ==journée==, à quelle heure apparaîtrait l'humain ?",
+      "image": "images/terre-en-un-jour.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "La Terre dessinée comme le cadran d'une horloge, entourée d'étoiles dorées",
+      "bandeau": "4,56 milliards d'années en 24 heures"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Le principe",
+      "titre": "Toute l'histoire en ==24 heures==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "La Terre s'est formée il y a 4,56 milliards d'années."
+        },
+        {
+          "type": "texte",
+          "texte": "Comprimons toute cette histoire en ==une seule journée== : la Terre naît ==à minuit==, et aujourd'hui, c'est ==minuit le soir==. Chaque heure représente alors environ ==190 millions d'années==, et chaque seconde, plus de 50 000 ans."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "2 · Du matin à l'après-midi",
+      "titre": "Une très longue ==matinée==",
+      "blocs": [
+        {
+          "type": "frise",
+          "etapes": [
+            {
+              "date": "00 h 00",
+              "texte": "La Terre se forme, couverte d'océans de magma."
+            },
+            {
+              "date": "00 h 50",
+              "texte": "Des continents et des océans existent."
+            },
+            {
+              "date": "05 h 35",
+              "texte": "Premières traces de vie non contestées."
+            },
+            {
+              "date": "12 h 57",
+              "texte": "Premières cellules à noyau."
+            },
+            {
+              "date": "15 h 35",
+              "texte": "Premiers organismes faits de plusieurs cellules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "3 · La soirée",
+      "titre": "Tout s'accélère le ==soir==",
+      "blocs": [
+        {
+          "type": "frise",
+          "etapes": [
+            {
+              "date": "21 h 10",
+              "texte": "Début de l'ère primaire (Paléozoïque) : la vie se diversifie."
+            },
+            {
+              "date": "22 h 40",
+              "texte": "Début de l'ère secondaire (Mésozoïque), celle des dinosaures."
+            },
+            {
+              "date": "23 h 39",
+              "texte": "Disparition des dinosaures, sauf une lignée : les oiseaux."
+            },
+            {
+              "date": "23 h 59 min 07 s",
+              "texte": "Apparition du genre Homo, le groupe des humains."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · La dernière minute",
+      "titre": "Nous, à ==23 h 59==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Le genre Homo, le groupe des humains, apparaît il y a environ 2,8 millions d'années."
+        },
+        {
+          "type": "texte",
+          "texte": "Dans notre journée, cela donne ==23 h 59 min 07 s== : moins d'==une minute== avant minuit. Et notre espèce, ==Homo sapiens==, n'occupe que ==les toutes dernières secondes== de la journée."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Ce que ça montre",
+      "titre": "La vie a pris son ==temps==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Pendant presque toute la journée, la vie reste très simple et aquatique."
+        },
+        {
+          "type": "texte",
+          "texte": "Les animaux et les plantes que l'on connaît n'arrivent ==qu'en soirée==. Les dinosaures règnent ==à peine une heure==. Et toute l'histoire humaine, des premiers outils à aujourd'hui, tient dans ==la dernière minute==."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Si l'histoire de la Terre tenait en une journée, le genre Homo apparaîtrait vers 23 h 59 min 07 s : dans la dernière minute.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/eres-geologiques/"
+      }
+    }
+  ]
+}

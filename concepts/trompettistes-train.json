@@ -1,0 +1,126 @@
+{
+  "id": "trompettistes-train",
+  "revision": 1,
+  "date": "2027-02-17",
+  "rubrique": "Sciences",
+  "accroche": "Pourquoi un savant a-t-il fait jouer des trompettistes dans un train ?",
+  "phraseBravo": "Pas besoin de trompettes pour fêter ça, mais le cœur y est.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Pourquoi un savant a-t-il fait jouer des ==trompettistes== dans un train ?",
+      "image": "images/trompettistes-train.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Une trompette dorée d'où s'échappent des notes de musique, devant des cercles bleus, roses et orangés",
+      "bandeau": "La preuve de l'effet Doppler"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · La théorie",
+      "titre": "Doppler, ==1842==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "À Prague, le physicien autrichien Christian Doppler présente une idée audacieuse."
+        },
+        {
+          "type": "texte",
+          "texte": "Quand une source de son ou de lumière ==se déplace==, les ondes qu'elle émet nous arrivent ==plus serrées== si elle approche, ==plus espacées== si elle s'éloigne. Ce qu'on perçoit change donc. Doppler en donne ==une description mathématique==… mais ==sans aucune expérience== pour la prouver."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · Une erreur",
+      "titre": "La couleur des ==étoiles==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Doppler voulait d'abord expliquer la couleur des étoiles."
+        },
+        {
+          "type": "texte",
+          "texte": "Pour lui, elles sont toutes ==blanches==, et leur couleur viendrait de leur mouvement. C'est ==faux== : elles bougent ==trop lentement== pour changer de couleur, qui dépend surtout de ==leur température==. Mais l'idée de fond était juste."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Le sceptique",
+      "titre": "Buys Ballot ==vérifie==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En 1845, le Néerlandais Christoph Buys Ballot n'est pas convaincu."
+        },
+        {
+          "type": "texte",
+          "texte": "Il doute que la théorie explique la couleur des étoiles. Mais il décide de la tester ==avec le son==. Il lui faut pour cela une source sonore ==en mouvement rapide==. Ce sera ==un train==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "4 · L'expérience",
+      "titre": "Une note, ==deux== sons",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "",
+              "texte": "Des trompettistes jouent une même note, dans un wagon ouvert tiré par une locomotive, entre Utrecht et Maarssen.",
+              "icone": "sourire"
+            },
+            {
+              "titre": "",
+              "texte": "Sur le quai, d'autres musiciens écoutent.",
+              "icone": "oeil"
+            },
+            {
+              "titre": "Le train approche",
+              "texte": "La note paraît plus aiguë. Il s'éloigne : elle paraît plus grave.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "",
+              "texte": "Doppler avait raison, au moins pour le son.",
+              "icone": "coeur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Et la lumière ?",
+      "titre": "Fizeau ==complète==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En 1848, le Français Hippolyte Fizeau arrive aux mêmes conclusions, sans connaître Doppler."
+        },
+        {
+          "type": "texte",
+          "texte": "Pour la lumière, il précise que ce n'est pas vraiment ==la couleur== qui change, mais ==les raies du spectre== : de fines lignes qu'on voit quand on décompose la lumière, comme dans un arc-en-ciel. Ce sont elles qui ==se décalent==. D'où le nom d'==effet Doppler-Fizeau==."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "En 1845, Buys Ballot a vérifié la théorie de Doppler avec des trompettistes dans un train : la même note paraissait plus aiguë à l'approche, plus grave ensuite.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/effet-doppler/"
+      }
+    }
+  ]
+}
