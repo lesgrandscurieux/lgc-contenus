@@ -126,6 +126,69 @@
       "accroche": "Qu'est-ce qui vous tourmente vraiment ?",
       "image": "images/epictete-tourments.webp",
       "imageRatio": 1.5
+    },
+    {
+      "id": "vide-vraiment-vide",
+      "revision": 1,
+      "date": "2027-02-01",
+      "rubrique": "Sciences",
+      "accroche": "Le vide est-il vraiment vide ?",
+      "image": "images/vide-vraiment-vide.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "democratie-liberte",
+      "revision": 1,
+      "date": "2027-02-02",
+      "rubrique": "Philosophie",
+      "accroche": "La démocratie peut-elle menacer la liberté ?",
+      "image": "images/democratie-liberte.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "dormir-sans-cerveau",
+      "revision": 1,
+      "date": "2027-02-03",
+      "rubrique": "Sciences",
+      "accroche": "Faut-il un cerveau pour dormir ?",
+      "image": "images/dormir-sans-cerveau.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "monde-des-idees",
+      "revision": 1,
+      "date": "2027-02-04",
+      "rubrique": "Philosophie",
+      "accroche": "Qu'est-ce que le « monde des Idées » de Platon ?",
+      "image": "images/monde-des-idees.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "apollinaire-ponctuation",
+      "revision": 1,
+      "date": "2027-02-05",
+      "rubrique": "Littérature",
+      "accroche": "Pourquoi Apollinaire a-t-il supprimé toute ponctuation ?",
+      "image": "images/apollinaire-ponctuation.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "oignon-larmes",
+      "revision": 1,
+      "date": "2027-02-06",
+      "rubrique": "Sciences",
+      "accroche": "Pourquoi l'oignon fait-il pleurer… et pas l'ail ?",
+      "image": "images/oignon-larmes.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "gps-relativite",
+      "revision": 1,
+      "date": "2027-02-07",
+      "rubrique": "Sciences",
+      "accroche": "Votre GPS tient-il compte de la relativité d'Einstein ?",
+      "image": "images/gps-relativite.webp",
+      "imageRatio": 1.5
     }
   ]
 }

@@ -1,0 +1,121 @@
+{
+  "id": "dormir-sans-cerveau",
+  "revision": 1,
+  "date": "2027-02-03",
+  "rubrique": "Sciences",
+  "accroche": "Faut-il un cerveau pour dormir ?",
+  "phraseBravo": "Vous pouvez aller dormir : une méduse le fait bien sans cerveau.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Faut-il un ==cerveau== pour dormir ?",
+      "image": "images/dormir-sans-cerveau.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Une méduse bleue endormie, avec des « Z » violets, parmi des étoiles dorées",
+      "bandeau": "Le sommeil des animaux les plus simples"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Un sommeil universel",
+      "titre": "Tout le monde ==dort==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Tous les animaux étudiés jusqu'ici ont une forme de sommeil."
+        },
+        {
+          "type": "texte",
+          "texte": "Des mammifères aux insectes, ==tous dorment==, chacun à sa façon : la frégate, par exemple, peut dormir ==en plein vol==, quelques minutes à la fois. Et la liste va plus loin qu'on ne le croit : jusqu'à des animaux ==sans cerveau==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "2 · Dormir, c'est quoi ?",
+      "titre": "Trois ==critères==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "",
+              "texte": "Une période de moindre activité, qui revient chaque jour.",
+              "icone": "lune"
+            },
+            {
+              "titre": "",
+              "texte": "Des réactions plus lentes, mais un réveil rapide si besoin.",
+              "icone": "oeil"
+            },
+            {
+              "titre": "",
+              "texte": "Un besoin de récupérer quand on a été privé de sommeil.",
+              "icone": "coeur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · La méduse Cassiopea",
+      "titre": "Une méduse qui ==somnole==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En 2017, des chercheurs de Caltech observent une méduse sans cerveau."
+        },
+        {
+          "type": "texte",
+          "texte": "La nuit, elle se contracte ==moins souvent== : environ 39 fois par minute, contre 58 le jour. Elle réagit ==plus lentement==. Et si on l'empêche de dormir, elle est ==moins active le lendemain==. Les trois critères sont réunis."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · L'hydre",
+      "titre": "Une sieste ==toutes les quatre heures==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "L'hydre, minuscule animal d'eau douce, n'a pas de cerveau non plus."
+        },
+        {
+          "type": "texte",
+          "texte": "En 2020, des chercheurs japonais montrent qu'elle alterne ==phases actives et phases de sommeil==, sur des cycles d'environ ==quatre heures==. Et la ==mélatonine==, qui aide à dormir chez de nombreux animaux, la fait dormir elle aussi."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Ce que ça change",
+      "titre": "Le sommeil, ==avant== le cerveau",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Le sommeil serait donc apparu très tôt dans l'histoire animale."
+        },
+        {
+          "type": "texte",
+          "texte": "Avant même ==les premiers cerveaux==. Il ne sert donc pas seulement à trier nos souvenirs ou à reposer nos neurones. Mais à quoi sert-il ==d'abord== ? Pour les chercheurs, la question reste ==en partie ouverte==."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Non : la méduse Cassiopea et l'hydre, qui n'ont pas de cerveau, ont elles aussi une forme de sommeil.",
+      "complement": "Le sommeil serait plus ancien que le cerveau lui-même.",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/pourquoi-dort-on/"
+      }
+    }
+  ]
+}

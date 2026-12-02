@@ -1,0 +1,132 @@
+{
+  "id": "vide-vraiment-vide",
+  "revision": 1,
+  "date": "2027-02-01",
+  "rubrique": "Sciences",
+  "accroche": "Le vide est-il vraiment vide ?",
+  "phraseBravo": "Vous en savez désormais beaucoup sur… rien.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Le ==vide== est-il vraiment vide ?",
+      "image": "images/vide-vraiment-vide.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Une silhouette lève le poing à l'entrée d'un immense tunnel circulaire qui se courbe, sur un fond étoilé violet",
+      "bandeau": "L'histoire d'un « rien »"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Une définition",
+      "titre": "Quand on a ==tout== enlevé",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Le vide, c'est un espace où il n'y a rien : ni matière, ni air."
+        },
+        {
+          "type": "texte",
+          "texte": "Facile à dire, mais ==est-ce possible== ? Depuis l'Antiquité, on se pose la question. Aujourd'hui, la physique répond ==oui et non== : on sait retirer tout ce que contient un espace, mais ce qui reste ==n'est jamais tout à fait rien==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "2 · Le débat antique",
+      "titre": "Démocrite ==contre== Aristote",
+      "blocs": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            {
+              "titre": "",
+              "lignes": [
+                "**Démocrite (Ve-IVe siècle av. J.-C.)** : le monde est fait de minuscules grains, les atomes, et de vide entre eux. Sans ce vide, les atomes n'auraient pas de place pour bouger.",
+                "**Aristote (IVe siècle av. J.-C.)** : le vide, c'est « ce qui n'est pas » : il ne peut donc pas exister. Tout espace est forcément rempli de quelque chose."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "texte": "C'est l'avis d'Aristote qui va dominer pendant des siècles."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "3 · Une idée qui change",
+      "titre": "Une scène ou un ==tissu== ?",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Avec Newton puis Einstein, le vide change de nature."
+        },
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "Newton (1687)",
+              "texte": "L'espace est une scène fixe. Le vide, c'est la scène sans personne dessus.",
+              "icone": "boite"
+            },
+            {
+              "titre": "Einstein (1915)",
+              "texte": "L'espace et le temps forment un tissu souple, que la matière déforme. Même vide, ce tissu existe.",
+              "icone": "etoile"
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "texte": "En 2015, on a capté ses vibrations : les ondes gravitationnelles."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · Le vide quantique",
+      "titre": "Un vide jamais ==tranquille==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Retirez tout, refroidissez au maximum : il se passe encore quelque chose."
+        },
+        {
+          "type": "texte",
+          "texte": "En physique quantique, rien ne peut être ==totalement au repos==, pas même le vide. Selon l'image courante, des ==paires de particules== y apparaissent sans cesse, puis disparaissent en un éclair. Le vide garde donc toujours ==un peu d'énergie==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Une énigme",
+      "titre": "Le moteur de l'==Univers== ?",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "L'Univers grandit de plus en plus vite. Et si c'était à cause du vide ?"
+        },
+        {
+          "type": "texte",
+          "texte": "On appelle ==énergie noire== ce qui provoque cette accélération. Elle pourrait bien être l'énergie du vide. Problème : quand on la calcule, on trouve une valeur ==10^120 fois trop grande== (un 1 suivi de 120 zéros). Une ==grande énigme== de la physique."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Le vide n'est jamais tout à fait vide : à toute petite échelle, il reste agité et garde un peu d'énergie.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/vide-histoire/"
+      }
+    }
+  ]
+}

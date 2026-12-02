@@ -1,0 +1,121 @@
+{
+  "id": "gps-relativite",
+  "revision": 1,
+  "date": "2027-02-07",
+  "rubrique": "Sciences",
+  "accroche": "Votre GPS tient-il compte de la relativité d'Einstein ?",
+  "phraseBravo": "Vous êtes arrivé à destination. Einstein vous remercie.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Votre ==GPS== tient-il compte de la relativité d'Einstein ?",
+      "image": "images/gps-relativite.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Un satellite envoie des ondes vers un GPS qui affiche un itinéraire sur une carte",
+      "bandeau": "Einstein dans votre poche"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Rappel",
+      "titre": "Le temps est ==élastique==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Plus on va vite, plus le temps passe lentement pour soi."
+        },
+        {
+          "type": "texte",
+          "texte": "C'est ==la dilatation du temps==, prédite par Einstein en 1905. On l'a mesurée dès 1971, avec des ==horloges atomiques== embarquées en avion. Mais elle a aussi un usage très concret, ==dans votre poche==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "2 · Comment marche le GPS",
+      "titre": "Une affaire de ==temps==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "",
+              "texte": "Des satellites envoient l'heure exacte, donnée par leurs horloges atomiques.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "",
+              "texte": "Votre téléphone compare ces heures avec le moment où il reçoit les signaux.",
+              "icone": "oeil"
+            },
+            {
+              "titre": "",
+              "texte": "Il en déduit sa distance à chaque satellite, donc sa position.",
+              "icone": "boite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Premier effet, la vitesse",
+      "titre": "Les satellites ==retardent==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Les satellites GPS filent à près de 14 000 km/h."
+        },
+        {
+          "type": "texte",
+          "texte": "À cette vitesse, la dilatation du temps joue : leurs horloges ==prennent du retard== sur les nôtres, d'environ ==7 millionièmes de seconde par jour==. C'est minuscule, mais c'est mesurable, et ça compte."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · Second effet, la gravité",
+      "titre": "Et pourtant, elles ==avancent==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Einstein a aussi montré que la gravité ralentit le temps."
+        },
+        {
+          "type": "texte",
+          "texte": "C'est la ==relativité générale==. Or à 20 000 km d'altitude, la gravité est plus faible qu'au sol : les horloges des satellites ==avancent== d'environ ==45 millionièmes de seconde par jour==. 45 d'avance, moins 7 de retard : ==38 millionièmes d'avance==, chaque jour."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Et si on oubliait Einstein ?",
+      "titre": "Des kilomètres d'==erreur==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "38 millionièmes de seconde, cela semble négligeable."
+        },
+        {
+          "type": "texte",
+          "texte": "Mais les signaux voyagent ==à la vitesse de la lumière== : un seul millionième de seconde d'écart, c'est déjà ==300 mètres== d'erreur. Sans correction, l'erreur grandirait d'environ ==10 kilomètres par jour==. Le système ==corrige l'écart en permanence== : Einstein vous guide à chaque trajet."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Oui : à cause de leur vitesse et de la gravité, les horloges des satellites GPS ne battent pas au même rythme que les nôtres. Le système corrige cet écart en permanence.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/relativite-restreinte-einstein/"
+      }
+    }
+  ]
+}

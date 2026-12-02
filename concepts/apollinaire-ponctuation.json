@@ -1,0 +1,126 @@
+{
+  "id": "apollinaire-ponctuation",
+  "revision": 1,
+  "date": "2027-02-05",
+  "rubrique": "Littérature",
+  "accroche": "Pourquoi Apollinaire a-t-il supprimé toute ponctuation ?",
+  "phraseBravo": "(Apollinaire, lui, aurait supprimé ce point.)",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Pourquoi Apollinaire a-t-il supprimé toute ==ponctuation== ?",
+      "image": "images/apollinaire-ponctuation.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Un livre ouvert orné de fleurs, entouré d'un point d'interrogation, d'un point d'exclamation et de points de suspension",
+      "bandeau": "Alcools (1913)"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Le recueil",
+      "titre": "Quinze ans de ==poèmes==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En avril 1913, Apollinaire publie Alcools, un recueil de poèmes."
+        },
+        {
+          "type": "texte",
+          "texte": "Il y rassemble des poèmes écrits ==pendant quinze ans==, dont le célèbre « Pont Mirabeau ». Des textes ==très variés==, rangés sans suivre l'ordre où ils ont été écrits : on passe de l'air des ==vieilles chansons== à la ==vie moderne==, de l'amour blessé à la ville."
+        },
+        {
+          "type": "citation",
+          "texte": "Le recueil s'ouvre sur un portrait cubiste du poète, dessiné par son ami Picasso.",
+          "taille": "petite"
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · Le geste",
+      "titre": "Pas un point, pas une ==virgule==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En relisant son texte une dernière fois avant l'impression, Apollinaire retire toute la ponctuation."
+        },
+        {
+          "type": "texte",
+          "texte": "Dans une lettre de 1913, il explique qu'il la juge ==inutile== : ==« le rythme même et la coupe des vers »== suffisent. Autrement dit, ce sont ==les retours à la ligne== et la musique des vers qui indiquent au lecteur où s'arrêter et où respirer."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "3 · Un recueil à deux visages",
+      "titre": "Tradition ==et== modernité",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "L'ancien",
+              "texte": "Les rimes, les strophes, l'air des vieilles chansons.",
+              "icone": "boite"
+            },
+            {
+              "titre": "Le nouveau",
+              "texte": "La ville, la vie moderne, une forme éclatée, et plus de ponctuation.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "",
+              "texte": "Pour le spécialiste Michel Décaudin, Apollinaire invente du neuf sans jeter l'ancien.",
+              "icone": "sourire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · Le contexte",
+      "titre": "L'ami des ==cubistes==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En 1904, Apollinaire se lie avec Picasso et Max Jacob."
+        },
+        {
+          "type": "texte",
+          "texte": "Il défend la peinture ==cubiste==, qui montre un objet sous plusieurs angles à la fois au lieu de le peindre tel qu'on le voit. Il s'en inspire dans ses poèmes : une forme ==éclatée==, en morceaux, qui multiplie ==les points de vue==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Un poète dans la guerre",
+      "titre": "Une vie ==brève==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En 1914, il s'engage dans l'artillerie."
+        },
+        {
+          "type": "texte",
+          "texte": "En première ligne, en Champagne, il continue d'écrire. Il publie ==Calligrammes== en avril 1918, puis meurt le 9 novembre de la même année, ==à 38 ans==, des suites de ==la grippe espagnole==, deux jours avant l'armistice."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Apollinaire a supprimé la ponctuation d'Alcools parce qu'il la jugeait inutile : pour lui, le rythme et la coupe des vers suffisent à guider la lecture.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/alcools-apollinaire/"
+      }
+    }
+  ]
+}

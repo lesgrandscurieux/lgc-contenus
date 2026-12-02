@@ -1,0 +1,138 @@
+{
+  "id": "democratie-liberte",
+  "revision": 1,
+  "date": "2027-02-02",
+  "rubrique": "Philosophie",
+  "accroche": "La démocratie peut-elle menacer la liberté ?",
+  "phraseBravo": "La majorité des lecteurs a aimé ce concept. Tocqueville, lui, s'en méfierait.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "La ==démocratie== peut-elle menacer la liberté ?",
+      "image": "images/democratie-liberte.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Trois poings levés vers le ciel, sous une colombe blanche qui s'envole",
+      "bandeau": "Ce que redoutait Tocqueville"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · L'auteur",
+      "titre": "Un aristocrate ==démocrate==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Alexis de Tocqueville (1805-1859) vient d'une vieille famille noble normande."
+        },
+        {
+          "type": "texte",
+          "texte": "En 1831, il part aux ==États-Unis==. Il en tire ==De la démocratie en Amérique==, en deux tomes (1835 et 1840). Il y juge la démocratie ==inévitable== et juste dans son principe… mais il en redoute les dérives."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · Sa définition",
+      "titre": "L'égalité des ==conditions==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Pour Tocqueville, la démocratie est d'abord un état de la société."
+        },
+        {
+          "type": "texte",
+          "texte": "C'est la fin des ==privilèges de naissance== : chacun peut changer de place dans la société et ==se pense l'égal des autres==. Ce n'est pas l'égalité des richesses. Pour lui, c'est ==« le fait générateur »== dont tout le reste découle."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "3 · Trois dangers",
+      "titre": "Quand l'égalité ==menace==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "La passion de l'égalité",
+              "texte": "Vouloir être égaux, quitte à l'être dans la servitude.",
+              "icone": "coeur"
+            },
+            {
+              "titre": "L'individualisme",
+              "texte": "Chacun se replie sur sa famille et ses amis, et délaisse la vie commune.",
+              "icone": "oeil"
+            },
+            {
+              "titre": "La tyrannie de la majorité",
+              "texte": "L'opinion du plus grand nombre fait taire les autres.",
+              "icone": "boite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · Une phrase choc",
+      "titre": "Égaux… mais ==pas libres== ?",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Tocqueville redoute un « goût dépravé pour l'égalité »."
+        },
+        {
+          "type": "texte",
+          "texte": "Celui qui pousse les hommes à ==préférer l'égalité dans la servitude à l'inégalité dans la liberté==. Ajouté à l'indifférence pour la vie politique, ce goût pourrait ouvrir la porte à ==un nouveau despotisme==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "5 · Les remèdes",
+      "titre": "Protéger la ==liberté==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "",
+              "texte": "Séparer les pouvoirs, avec des juges indépendants.",
+              "icone": "boite"
+            },
+            {
+              "titre": "",
+              "texte": "Des communes autonomes et une presse libre.",
+              "icone": "oeil"
+            },
+            {
+              "titre": "",
+              "texte": "Des associations vivantes, pour que les citoyens se défendent ensemble.",
+              "icone": "sourire"
+            },
+            {
+              "titre": "",
+              "texte": "La religion, comme ciment du lien moral.",
+              "icone": "coeur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Pour Tocqueville, la démocratie est une marche vers l'égalité. Mais la passion de l'égalité, l'individualisme et la tyrannie de la majorité peuvent étouffer la liberté, si rien ne les contrebalance.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/tocqueville-et-la-democratie/"
+      }
+    }
+  ]
+}

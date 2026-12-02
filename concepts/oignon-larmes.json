@@ -1,0 +1,99 @@
+{
+  "id": "oignon-larmes",
+  "revision": 1,
+  "date": "2027-02-06",
+  "rubrique": "Sciences",
+  "accroche": "Pourquoi l'oignon fait-il pleurer… et pas l'ail ?",
+  "phraseBravo": "Vous pouvez sécher vos larmes : c'est fini.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Pourquoi l'oignon fait-il ==pleurer==… et pas l'ail ?",
+      "image": "images/oignon-larmes.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Des oignons rouges et des têtes d'ail devant un livre de cuisine ouvert, avec quelques gouttes d'eau",
+      "bandeau": "Une arme chimique dans votre cuisine"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Une défense",
+      "titre": "Une arme ==chimique==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Couper un oignon, c'est déclencher son système de défense."
+        },
+        {
+          "type": "texte",
+          "texte": "Comme l'ail et l'échalote, l'oignon puise ==du soufre== dans le sol et le stocke dans ses cellules, sous forme de ==molécules inoffensives==. Tant que les cellules restent intactes, il ne se passe rien."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "2 · La réaction",
+      "titre": "Deux ==enzymes==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "Le couteau brise les cellules",
+              "texte": "Les molécules soufrées rencontrent une enzyme, une molécule qui déclenche une réaction chimique.",
+              "icone": "boite"
+            },
+            {
+              "titre": "",
+              "texte": "Cette première enzyme les transforme en une nouvelle substance.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "",
+              "texte": "Une seconde enzyme, découverte en 2002, en fait un gaz qui pique les yeux.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "",
+              "texte": "Le gaz atteint vos yeux en quelques secondes : leurs nerfs le détectent et déclenchent les larmes.",
+              "icone": "oeil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Et l'ail ?",
+      "titre": "L'ail, ==sans larmes==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "L'ail contient lui aussi du soufre."
+        },
+        {
+          "type": "texte",
+          "texte": "Mais il ne possède pas ==la seconde enzyme==, celle qui fabrique le gaz irritant. Résultat : on peut l'émincer ==sans pleurer==. Nos larmes, elles, ne servent qu'à ==rincer l'œil== et à le débarrasser du gaz."
+        },
+        {
+          "type": "citation",
+          "texte": "La découverte de cette seconde enzyme a valu à ses auteurs un prix Ig Nobel de chimie, en 2013.",
+          "taille": "petite"
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "En coupant un oignon, on libère un gaz soufré qui irrite les yeux ; il est fabriqué par une enzyme que l'ail ne possède pas.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/pourquoi-les-oignons-font-ils-pleurer/"
+      }
+    }
+  ]
+}

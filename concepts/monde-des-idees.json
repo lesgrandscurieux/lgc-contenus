@@ -1,0 +1,119 @@
+{
+  "id": "monde-des-idees",
+  "revision": 1,
+  "date": "2027-02-04",
+  "rubrique": "Philosophie",
+  "accroche": "Qu'est-ce que le « monde des Idées » de Platon ?",
+  "phraseBravo": "Quelque part, dans le monde des Idées, il existe un lecteur parfait. Vous n'en êtes pas loin.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Qu'est-ce que le « monde des ==Idées== » de Platon ?",
+      "image": "images/monde-des-idees.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Deux grands cercles, l'un bleu, l'autre rose, qui se chevauchent",
+      "bandeau": "Le cœur de la philosophie de Platon"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "1 · Deux mondes",
+      "titre": "Les modèles et les ==copies==",
+      "blocs": [
+        {
+          "type": "flux",
+          "cases": [
+            {
+              "titre": "Le monde des Idées",
+              "texte": "Des modèles parfaits, éternels, qui ne changent jamais.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "Le monde sensible, le nôtre",
+              "texte": "Un monde d'apparences, où tout change et finit par disparaître.",
+              "icone": "oeil"
+            }
+          ],
+          "liens": [
+            "est imparfaitement copié par"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · Un exemple",
+      "titre": "La Beauté ==elle-même==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Une fleur est belle, un visage aussi. Mais qu'est-ce que la Beauté ?"
+        },
+        {
+          "type": "texte",
+          "texte": "Pour Platon, ==l'Idée de Beauté== existe indépendamment de toutes les choses belles. Celles-ci n'en sont que des ==copies imparfaites== : elles fanent, vieillissent. L'Idée, elle, ==ne change jamais==. Il en va de même pour ==la Justice==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Pourquoi un autre monde ?",
+      "titre": "Une vérité qui ne ==bouge== pas",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Platon cherche une vérité absolue, qui existe avant nous."
+        },
+        {
+          "type": "texte",
+          "texte": "Or, dans notre monde, ==tout change== : ce qui est beau aujourd'hui fane demain. Impossible d'y fonder une vérité certaine. Il faut donc des modèles ==éternels et immuables==, qui existent ==indépendamment== des choses : les Idées."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · Comment les connaître",
+      "titre": "Voir ==avec l'esprit==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Nos sens ne nous montrent que des copies."
+        },
+        {
+          "type": "texte",
+          "texte": "La vraie connaissance passe donc par ==la raison==, qui seule peut contempler les Idées. Platon l'illustre par une image célèbre, ==l'allégorie de la caverne==, où des prisonniers prennent ==des ombres== pour la réalité."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Se souvenir",
+      "titre": "Apprendre, c'est ==se souvenir==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Et si vous saviez déjà tout, sans le savoir ?"
+        },
+        {
+          "type": "texte",
+          "texte": "Pour Platon, notre âme a connu les Idées ==avant notre naissance==. Apprendre, c'est donc ==se ressouvenir== de vérités oubliées : c'est la théorie de ==la réminiscence==, exposée dans le Ménon. La connaissance existe ==avant== l'expérience."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Pour Platon, le monde des Idées rassemble les modèles parfaits et éternels des choses ; ce que nous voyons n'en est qu'une copie imparfaite.",
+      "complement": "Seule la raison peut les contempler.",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/platon-vs-aristote/"
+      }
+    }
+  ]
+}
