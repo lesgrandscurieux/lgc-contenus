@@ -3,7 +3,7 @@
   "concepts": [
     {
       "id": "sommeil",
-      "revision": 2,
+      "revision": 3,
       "date": "2027-01-18",
       "rubrique": "Sciences",
       "accroche": "Pourquoi dormons-nous ?",
@@ -12,7 +12,7 @@
     },
     {
       "id": "platon-aristote",
-      "revision": 2,
+      "revision": 3,
       "date": "2027-01-19",
       "rubrique": "Philosophie",
       "accroche": "Êtes-vous plutôt Platon ou Aristote ?",
@@ -21,7 +21,7 @@
     },
     {
       "id": "temps-relatif",
-      "revision": 1,
+      "revision": 2,
       "date": "2027-01-20",
       "rubrique": "Sciences",
       "accroche": "Le temps passe-t-il à la même vitesse pour tout le monde ?",
@@ -30,7 +30,7 @@
     },
     {
       "id": "epicurien",
-      "revision": 1,
+      "revision": 2,
       "date": "2027-01-21",
       "rubrique": "Philosophie",
       "accroche": "Être épicurien, est-ce profiter de tout ?",
@@ -39,7 +39,7 @@
     },
     {
       "id": "bovarysme",
-      "revision": 1,
+      "revision": 2,
       "date": "2027-01-22",
       "rubrique": "Littérature",
       "accroche": "Êtes-vous atteint de bovarysme ?",
@@ -48,7 +48,7 @@
     },
     {
       "id": "sel-glace",
-      "revision": 1,
+      "revision": 2,
       "date": "2027-01-23",
       "rubrique": "Sciences",
       "accroche": "Pourquoi le sel fait-il fondre la glace ?",
@@ -57,7 +57,7 @@
     },
     {
       "id": "femmes-scientifiques",
-      "revision": 1,
+      "revision": 2,
       "date": "2027-01-24",
       "rubrique": "Sciences",
       "accroche": "Pourquoi connaît-on si peu de femmes scientifiques ?",

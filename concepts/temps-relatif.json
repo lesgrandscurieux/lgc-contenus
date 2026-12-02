@@ -1,6 +1,6 @@
 {
   "id": "temps-relatif",
-  "revision": 1,
+  "revision": 2,
   "date": "2027-01-20",
   "rubrique": "Sciences",
   "accroche": "Le temps passe-t-il à la même vitesse pour tout le monde ?",
@@ -117,7 +117,7 @@
       "lectures": [],
       "lien": {
         "texte": "Lire l'article sur Les Grands Curieux",
-        "url": "https://lesgrandscurieux.fr"
+        "url": "https://lesgrandscurieux.fr/relativite-restreinte-einstein/"
       }
     }
   ]

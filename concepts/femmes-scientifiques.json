@@ -1,6 +1,6 @@
 {
   "id": "femmes-scientifiques",
-  "revision": 1,
+  "revision": 2,
   "date": "2027-01-24",
   "rubrique": "Sciences",
   "accroche": "Pourquoi connaît-on si peu de femmes scientifiques ?",
@@ -123,7 +123,7 @@
       "lectures": [],
       "lien": {
         "texte": "Lire l'article sur Les Grands Curieux",
-        "url": "https://lesgrandscurieux.fr"
+        "url": "https://lesgrandscurieux.fr/effet-matilda/"
       }
     }
   ]

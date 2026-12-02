@@ -1,6 +1,6 @@
 {
   "id": "sel-glace",
-  "revision": 1,
+  "revision": 2,
   "date": "2027-01-23",
   "rubrique": "Sciences",
   "accroche": "Pourquoi le sel fait-il fondre la glace ?",
@@ -82,7 +82,7 @@
       "lectures": [],
       "lien": {
         "texte": "Lire l'article sur Les Grands Curieux",
-        "url": "https://lesgrandscurieux.fr"
+        "url": "https://lesgrandscurieux.fr/pourquoi-le-sel-fait-il-fondre-la-glace/"
       }
     }
   ]

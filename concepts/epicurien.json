@@ -1,6 +1,6 @@
 {
   "id": "epicurien",
-  "revision": 1,
+  "revision": 2,
   "date": "2027-01-21",
   "rubrique": "Philosophie",
   "accroche": "Être épicurien, est-ce profiter de tout ?",
@@ -130,7 +130,7 @@
       "lectures": [],
       "lien": {
         "texte": "Lire l'article sur Les Grands Curieux",
-        "url": "https://lesgrandscurieux.fr"
+        "url": "https://lesgrandscurieux.fr/epicure-et-lepicurisme/"
       }
     }
   ]

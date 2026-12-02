@@ -1,6 +1,6 @@
 {
   "id": "bovarysme",
-  "revision": 1,
+  "revision": 2,
   "date": "2027-01-22",
   "rubrique": "Littérature",
   "accroche": "Êtes-vous atteint de bovarysme ?",
@@ -115,7 +115,7 @@
       "lectures": [],
       "lien": {
         "texte": "Lire l'article sur Les Grands Curieux",
-        "url": "https://lesgrandscurieux.fr"
+        "url": "https://lesgrandscurieux.fr/madame-bovary-flaubert/"
       }
     }
   ]

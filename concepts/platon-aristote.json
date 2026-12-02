@@ -1,6 +1,6 @@
 {
   "id": "platon-aristote",
-  "revision": 2,
+  "revision": 3,
   "date": "2027-01-19",
   "rubrique": "Philosophie",
   "accroche": "Êtes-vous plutôt Platon ou Aristote ?",
@@ -134,7 +134,7 @@
       "lectures": [],
       "lien": {
         "texte": "Lire l'article sur Les Grands Curieux",
-        "url": "https://lesgrandscurieux.fr"
+        "url": "https://lesgrandscurieux.fr/platon-vs-aristote/"
       }
     }
   ]
