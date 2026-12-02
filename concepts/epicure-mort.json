@@ -1,0 +1,126 @@
+{
+  "id": "epicure-mort",
+  "revision": 1,
+  "date": "2027-02-11",
+  "rubrique": "Philosophie",
+  "accroche": "Pourquoi Épicure dit-il qu'il ne faut pas craindre la mort ?",
+  "phraseBravo": "Bonne nouvelle : ce concept ne vous a fait aucun mal. Épicure non plus.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Pourquoi Épicure dit-il qu'il ne faut pas craindre la ==mort== ?",
+      "image": "images/epicure-mort.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Un chaton tigré endormi sur un coussin, devant des montagnes orangées, sous un croissant de lune et des étoiles",
+      "bandeau": "La Lettre à Ménécée"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Le point de départ",
+      "titre": "Tout est fait d'==atomes==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Comme Démocrite, Épicure pense que le monde est fait d'atomes et de vide."
+        },
+        {
+          "type": "texte",
+          "texte": "Ces atomes, minuscules et indestructibles, composent ==toute la matière== : notre corps, bien sûr… mais aussi ==notre âme==. Pour Épicure, l'âme est donc ==matérielle==, et ==mortelle== comme le corps."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · L'argument",
+      "titre": "Elle et nous, ==jamais== ensemble",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "« Tant que nous existons la mort n'est pas, et quand la mort est là nous ne sommes plus. »"
+        },
+        {
+          "type": "texte",
+          "texte": "À la mort, les atomes de l'âme ==se dispersent== : il n'y a ==plus personne pour sentir== quoi que ce soit. Rien à vivre, donc rien à redouter."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "3 · Le raisonnement",
+      "titre": "Rien à ==craindre==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "",
+              "texte": "Pour Épicure, ce qui est bon ou mauvais, c'est ce qu'on ressent : le plaisir ou la douleur.",
+              "icone": "coeur"
+            },
+            {
+              "titre": "",
+              "texte": "Or la mort, c'est la fin de toute sensation : on ne ressent plus rien.",
+              "icone": "lune"
+            },
+            {
+              "titre": "",
+              "texte": "La mort n'est donc ni bonne ni mauvaise pour nous : elle n'est rien.",
+              "icone": "sourire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · Et les dieux ?",
+      "titre": "Des dieux ==indifférents==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Autre grande peur des Anciens : la colère des dieux."
+        },
+        {
+          "type": "texte",
+          "texte": "Pour Épicure, les dieux existent, mais ==vivent tranquillement==, sans se soucier de nous. Le monde est né ==du hasard des atomes==. Et si l'âme est mortelle, ==l'enfer n'existe pas== : rien à redouter après la mort non plus."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Ce qu'on y gagne",
+      "titre": "Mieux ==goûter== la vie",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Débarrassé de cette peur, que gagne-t-on ?"
+        },
+        {
+          "type": "texte",
+          "texte": "Selon la Lettre à Ménécée, savoir que ==la mort n'est rien pour nous== permet de mieux apprécier ==les joies d'une vie éphémère==. C'est un premier pas vers ==l'ataraxie==, l'absence de trouble que vise Épicure."
+        },
+        {
+          "type": "citation",
+          "texte": "Le « quadruple remède » épicurien : les dieux ne sont pas à craindre ; la mort non plus ; le bien est facile à obtenir ; le mal, facile à supporter.",
+          "taille": "petite"
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Pour Épicure, tant que nous sommes là, la mort n'est pas, et quand elle est là, nous ne sommes plus : il n'y a plus rien à ressentir, donc rien à craindre.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/epicure-et-lepicurisme/"
+      }
+    }
+  ]
+}

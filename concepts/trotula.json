@@ -1,0 +1,134 @@
+{
+  "id": "trotula",
+  "revision": 1,
+  "date": "2027-02-10",
+  "rubrique": "Sciences",
+  "accroche": "Qui a écrit le traité de gynécologie de référence du Moyen Âge ?",
+  "phraseBravo": "Et cette fois, votre nom sera recopié correctement.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Qui a écrit le ==traité== de gynécologie de référence du Moyen Âge ?",
+      "image": "images/trotula.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Un parchemin déroulé portant l'inscription « L'effet Matilda »",
+      "bandeau": "Trotula de Salerne"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "1 · L'effet Matilda",
+      "titre": "Des savantes ==effacées==",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "En 1993, l'historienne Margaret Rossiter donne un nom à un phénomène : l'effet Matilda."
+        },
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "",
+              "texte": "Une femme scientifique produit un travail reconnu.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "",
+              "texte": "Son nom s'efface, ou devient celui d'un homme.",
+              "icone": "oeil"
+            },
+            {
+              "titre": "",
+              "texte": "La postérité retient l'homme, pas elle.",
+              "icone": "boite"
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "texte": "Parmi les premiers exemples de Rossiter : une médecin du Moyen Âge."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · Une médecin",
+      "titre": "À ==Salerne==, au XIIe siècle",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En Italie du Sud, une femme médecin soigne des femmes malades."
+        },
+        {
+          "type": "texte",
+          "texte": "Elle s'appelle ==Trotula==. Elle écrit plusieurs ouvrages sur ==la santé des femmes==, dont Le Soin des maladies des femmes. Ce texte devient ==la référence de la gynécologie== au Moyen Âge, traduit dans ==plusieurs langues==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Une erreur de copie",
+      "titre": "Un nom ==masculinisé==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "D'après l'historienne Margaret Rossiter, un moine copiste prend une liberté."
+        },
+        {
+          "type": "texte",
+          "texte": "Persuadé qu'une personne aussi savante ne peut être qu'==un homme==, il recopie son nom ==au masculin==. Cette « petite liberté » entretient, ==pendant des siècles==, une confusion sur le sexe de l'auteur."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · Rétrogradée",
+      "titre": "Simple ==sage-femme== ?",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Au XXe siècle encore, le doute persiste."
+        },
+        {
+          "type": "texte",
+          "texte": "L'historien allemand de la médecine ==Karl Sudhoff== la réduit au rang de ==sage-femme==. Pour lui, des traités aussi importants n'ont pu être écrits que par ==un médecin… homme==. Le préjugé a la vie dure."
+        },
+        {
+          "type": "citation",
+          "texte": "Une édition de 1566 attribue même le texte à un certain « Eros ».",
+          "taille": "petite"
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Ce qu'en disent les historiens",
+      "titre": "Une histoire ==plus complexe==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Les recherches récentes nuancent ce récit."
+        },
+        {
+          "type": "texte",
+          "texte": "L'historienne ==Monica Green== a montré que l'ensemble appelé « Trotula » réunit en fait ==plusieurs textes==, d'auteurs différents. L'un d'eux remonte bien à ==une femme médecin de Salerne, Trota==. Son effacement, lui, reste réel."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Trotula, médecin à Salerne au XIIe siècle, a écrit un traité de référence sur la santé des femmes. D'après Rossiter, un copiste a masculinisé son nom, et la confusion a duré des siècles.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/effet-matilda/"
+      }
+    }
+  ]
+}

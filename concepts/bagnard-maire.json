@@ -1,0 +1,126 @@
+{
+  "id": "bagnard-maire",
+  "revision": 1,
+  "date": "2027-02-12",
+  "rubrique": "Littérature",
+  "accroche": "Comment un ancien bagnard devient-il maire ?",
+  "phraseBravo": "Monsieur le maire vous remercie pour votre lecture.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Comment un ancien ==bagnard== devient-il maire ?",
+      "image": "images/bagnard-maire.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Un homme en costume fait un discours derrière un pupitre, vu à travers des barreaux",
+      "bandeau": "Les Misérables de Victor Hugo (1862)"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Le roman",
+      "titre": "Un peuple de ==misérables==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Les Misérables paraît en 1862, en dix volumes."
+        },
+        {
+          "type": "texte",
+          "texte": "Victor Hugo y suit toute la vie de ==Jean Valjean==, et autour de lui ==Fantine, Cosette== et tout un peuple de pauvres gens, dont il fait des héros. Un grand roman sur ==la justice, la misère== et la possibilité de ==se racheter==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · La sortie du bagne",
+      "titre": "Un homme ==rejeté==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Jean Valjean sort du bagne, une prison de travaux forcés, après de longues années."
+        },
+        {
+          "type": "texte",
+          "texte": "Partout où il se présente, on le chasse : parce qu'il est ==un ancien bagnard==, personne ne veut lui donner sa chance. Personne… sauf ==l'évêque Myriel==, qui l'accueille avec ==une bonté sans égale==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Le tournant",
+      "titre": "Choisir le ==bien==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "La bonté de l'évêque bouleverse Jean Valjean."
+        },
+        {
+          "type": "texte",
+          "texte": "Lui qui n'avait connu que ==la dureté==, il décide de ==se consacrer au bien==. Hugo montre ainsi à quel point ==la façon dont on traite les autres== façonne leur destin : une seule rencontre peut ==changer une vie==, même la plus abîmée."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "4 · La métamorphose",
+      "titre": "Devenir ==Monsieur Madeleine==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "Il change de nom",
+              "texte": "Il s'appelle désormais Monsieur Madeleine.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "",
+              "texte": "Il devient un industriel prospère.",
+              "icone": "boite"
+            },
+            {
+              "titre": "",
+              "texte": "Sa générosité envers ses ouvriers et les habitants fait l'admiration de tous.",
+              "icone": "coeur"
+            },
+            {
+              "titre": "",
+              "texte": "Il est élu maire de sa commune.",
+              "icone": "sourire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · D'autres destins",
+      "titre": "Fantine et ==Cosette==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Autour de lui, d'autres vies s'entremêlent."
+        },
+        {
+          "type": "texte",
+          "texte": "Celle de ==Fantine== et de sa fille ==Cosette==, exploitée par ==les Thénardier==, des aubergistes cupides. Jean Valjean finira par ==élever Cosette comme sa fille==. Mais l'inspecteur ==Javert==, lui, ne cesse de traquer l'ancien bagnard."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Touché par la bonté de l'évêque Myriel, Jean Valjean décide de se consacrer au bien ; devenu industriel, il est élu maire sous le nom de Monsieur Madeleine.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/les-miserables-victor-hugo/"
+      }
+    }
+  ]
+}

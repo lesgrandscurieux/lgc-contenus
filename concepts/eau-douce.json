@@ -1,0 +1,143 @@
+{
+  "id": "eau-douce",
+  "revision": 1,
+  "date": "2027-02-08",
+  "rubrique": "Sciences",
+  "accroche": "Quelle part de l'eau sur Terre est douce ?",
+  "phraseBravo": "Un verre d'eau pour fêter ça ? Douce, de préférence.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Quelle part de l'eau sur Terre est ==douce== ?",
+      "image": "images/eau-douce.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Un lac de montagne bordé de sapins sous la pluie, avec une grosse goutte d'eau jaune",
+      "bandeau": "La planète bleue… et salée"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · La planète bleue",
+      "titre": "Beaucoup d'==eau==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "L'eau recouvre plus de 70 % de la surface de la Terre."
+        },
+        {
+          "type": "texte",
+          "texte": "En tout, la planète en compte environ ==1,4 milliard de km³==. Et ce chiffre ==ne change pratiquement pas== : l'eau tourne en circuit fermé, en répétant son cycle à l'infini, ==toujours avec la même quantité==."
+        },
+        {
+          "type": "citation",
+          "texte": "L'eau compose aussi environ 60 % du corps humain.",
+          "taille": "petite"
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "2 · La répartition",
+      "titre": "Presque tout est ==salé==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "97,5 %",
+              "texte": "De l'eau salée.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "2,5 %",
+              "texte": "De l'eau douce.",
+              "icone": "coeur"
+            },
+            {
+              "titre": "",
+              "texte": "Et sur ces 2,5 %, près de 70 % sont gelés dans les glaciers et les calottes polaires.",
+              "icone": "boite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Ce qui reste",
+      "titre": "Une ==infime== partie",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Imaginez toute l'eau de la Terre dans une bouteille d'un litre."
+        },
+        {
+          "type": "texte",
+          "texte": "L'eau douce n'en remplirait que ==25 ml==, moins de deux cuillères à soupe. Retirez la glace : il reste environ ==7 ml==, une demi-cuillère, pour les nappes, les lacs et les rivières. Et l'eau ==facile à atteindre== n'en est qu'une toute petite partie."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "4 · Le grand cycle",
+      "titre": "Un voyage ==sans fin==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "",
+              "texte": "L'eau s'évapore de la surface de la Terre.",
+              "icone": "sourire"
+            },
+            {
+              "titre": "",
+              "texte": "Elle forme des nuages, puis retombe en pluie.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "",
+              "texte": "Elle rejoint les sols, les plantes, les rivières et les lacs.",
+              "icone": "oeil"
+            },
+            {
+              "titre": "",
+              "texte": "Elle retourne à l'océan… et le cycle recommence.",
+              "icone": "coeur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Sous nos pieds",
+      "titre": "Les ==nappes== souterraines",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Une partie de la pluie s'infiltre dans le sol."
+        },
+        {
+          "type": "texte",
+          "texte": "Elle forme deux sortes de réserves : les ==nappes phréatiques==, proches de la surface, et les ==nappes captives==, plus profondes, emprisonnées ==sous une couche imperméable==. Filtrées par le sol et la roche, elles alimentent ==les sources==."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Environ 2,5 % seulement de l'eau sur Terre est douce, et près de 70 % de cette eau douce est gelée dans les glaciers et les calottes polaires.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/cycle-de-leau/"
+      }
+    }
+  ]
+}

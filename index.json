@@ -189,6 +189,69 @@
       "accroche": "Votre GPS tient-il compte de la relativité d'Einstein ?",
       "image": "images/gps-relativite.webp",
       "imageRatio": 1.5
+    },
+    {
+      "id": "eau-douce",
+      "revision": 1,
+      "date": "2027-02-08",
+      "rubrique": "Sciences",
+      "accroche": "Quelle part de l'eau sur Terre est douce ?",
+      "image": "images/eau-douce.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "obeir-aux-lois",
+      "revision": 1,
+      "date": "2027-02-09",
+      "rubrique": "Philosophie",
+      "accroche": "Pourquoi obéissons-nous aux lois ?",
+      "image": "images/obeir-aux-lois.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "trotula",
+      "revision": 1,
+      "date": "2027-02-10",
+      "rubrique": "Sciences",
+      "accroche": "Qui a écrit le traité de gynécologie de référence du Moyen Âge ?",
+      "image": "images/trotula.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "epicure-mort",
+      "revision": 1,
+      "date": "2027-02-11",
+      "rubrique": "Philosophie",
+      "accroche": "Pourquoi Épicure dit-il qu'il ne faut pas craindre la mort ?",
+      "image": "images/epicure-mort.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "bagnard-maire",
+      "revision": 1,
+      "date": "2027-02-12",
+      "rubrique": "Littérature",
+      "accroche": "Comment un ancien bagnard devient-il maire ?",
+      "image": "images/bagnard-maire.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "chair-de-poule",
+      "revision": 1,
+      "date": "2027-02-13",
+      "rubrique": "Sciences",
+      "accroche": "Pourquoi a-t-on la chair de poule ?",
+      "image": "images/chair-de-poule.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "marc-aurele-autres",
+      "revision": 1,
+      "date": "2027-02-14",
+      "rubrique": "Philosophie",
+      "accroche": "Comment Marc Aurèle se préparait-il à supporter les autres ?",
+      "image": "images/marc-aurele-autres.webp",
+      "imageRatio": 1.5
     }
   ]
 }

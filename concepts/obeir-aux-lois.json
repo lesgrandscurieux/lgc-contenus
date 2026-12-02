@@ -1,0 +1,126 @@
+{
+  "id": "obeir-aux-lois",
+  "revision": 1,
+  "date": "2027-02-09",
+  "rubrique": "Philosophie",
+  "accroche": "Pourquoi obéissons-nous aux lois ?",
+  "phraseBravo": "Vous avez lu jusqu'au bout. Librement, bien sûr.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Pourquoi ==obéissons==-nous aux lois ?",
+      "image": "images/obeir-aux-lois.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Statue en bronze de la Justice, les yeux bandés, une balance dans une main et une épée dans l'autre",
+      "bandeau": "Le Contrat social de Rousseau (1762)"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · La question",
+      "titre": "Un pouvoir ==légitime== ?",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En 1762, Jean-Jacques Rousseau publie Du contrat social."
+        },
+        {
+          "type": "texte",
+          "texte": "Le philosophe genevois y pose une question simple et vertigineuse : ==pourquoi devrait-on obéir à un pouvoir ?== À quelle condition un gouvernement ==mérite-t-il qu'on lui obéisse==, au lieu de simplement nous imposer sa force ? C'est ce qu'on appelle un pouvoir ==légitime==."
+        },
+        {
+          "type": "citation",
+          "texte": "À sa sortie, le livre est interdit en France, puis condamné et brûlé à Genève.",
+          "taille": "petite"
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · Le problème",
+      "titre": "Rester ==libre== en société",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Un jour, les hommes ont dû unir leurs forces pour survivre."
+        },
+        {
+          "type": "texte",
+          "texte": "Mais comment s'associer ==sans perdre sa liberté== ? Rousseau cherche une association où chacun, ==« s'unissant à tous, n'obéisse pourtant qu'à lui-même »==. C'est, pour lui, ==le problème fondamental== de la politique."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · La solution",
+      "titre": "Le ==pacte== social",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Chacun accepte de mettre ses forces en commun avec celles des autres."
+        },
+        {
+          "type": "texte",
+          "texte": "Et tous décident de suivre ==la volonté générale== : ce que veut le peuple pour ==le bien de tous==, et non pour l'intérêt de chacun. De ce pacte naît ==une communauté politique==, la République, dont les membres forment ensemble ==le Peuple==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "4 · Deux casquettes",
+      "titre": "Citoyen ==et== sujet",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "Citoyen",
+              "texte": "Je participe à l'autorité souveraine, je fais la loi.",
+              "icone": "coeur"
+            },
+            {
+              "titre": "Sujet",
+              "texte": "Je suis soumis aux lois de l'État.",
+              "icone": "boite"
+            },
+            {
+              "titre": "",
+              "texte": "En obéissant à la loi, j'obéis donc à une loi dont je suis l'auteur.",
+              "icone": "etoile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Ce qu'on y gagne",
+      "titre": "Une autre ==liberté==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Dans le pacte, chacun renonce à sa liberté naturelle : faire tout ce qu'il veut, s'il en a la force."
+        },
+        {
+          "type": "texte",
+          "texte": "Mais il gagne ==une liberté civile==, protégée par la loi, et ==l'égalité== avec les autres citoyens. Le peuple devient ==souverain== : c'est toujours lui qui fait les lois, et ==personne ne peut les voter à sa place==."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Pour Rousseau, une loi n'est légitime que si nous en sommes les auteurs : dans le contrat social, obéir à la loi, c'est obéir à soi-même.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/rousseau-contrat-social/"
+      }
+    }
+  ]
+}

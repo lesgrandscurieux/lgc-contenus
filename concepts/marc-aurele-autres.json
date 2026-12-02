@@ -1,0 +1,109 @@
+{
+  "id": "marc-aurele-autres",
+  "revision": 1,
+  "date": "2027-02-14",
+  "rubrique": "Philosophie",
+  "accroche": "Comment Marc Aurèle se préparait-il à supporter les autres ?",
+  "phraseBravo": "Vous n'avez croisé aucun fourbe dans ce concept. Belle journée.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Comment Marc Aurèle se préparait-il à supporter les ==autres== ?",
+      "image": "images/marc-aurele-autres.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Buste en marbre de l'empereur Marc Aurèle, devant un cercle rose et entre deux colonnes antiques",
+      "bandeau": "Pensées pour moi-même"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · L'exercice",
+      "titre": "Dès ==l'aurore==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Chaque matin, l'empereur se préparait au pire."
+        },
+        {
+          "type": "texte",
+          "texte": "Dans ses Pensées, il s'écrit : « ==Je rencontrerai un indiscret, un ingrat, un insolent, un fourbe, un envieux, un insociable.== » Pas par pessimisme : pour ne pas être ==surpris==. Celui qui s'attend aux défauts des autres n'en est plus ==troublé==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · L'explication",
+      "titre": "Par ==ignorance==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Pourquoi les autres se conduisent-ils mal ?"
+        },
+        {
+          "type": "texte",
+          "texte": "Pour Marc Aurèle, ce n'est pas par plaisir de nuire. C'est par ==ignorance== : ils ne savent pas distinguer ==le bien du mal==. Le méchant se trompe, il ne veut pas vraiment faire le mal. On peut donc le ==comprendre== plutôt que le haïr."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Le piège",
+      "titre": "La haine se retourne ==contre soi==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En vouloir à quelqu'un, c'est d'abord se faire du mal."
+        },
+        {
+          "type": "texte",
+          "texte": "La colère et la haine troublent ==notre propre sérénité==, celle que le sage cherche avant tout. Même si quelqu'un nous blesse volontairement, il agit selon ==sa nature== ou son ignorance. Ce qui dépend de nous, c'est notre ==réaction==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · Le regard des autres",
+      "titre": "Ne pas dépendre de leur ==avis==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "« Celui qui aime la gloire met son propre bonheur dans les émotions d'un autre. »"
+        },
+        {
+          "type": "texte",
+          "texte": "Chercher l'approbation des autres, c'est ==leur confier son bonheur==. L'homme intelligent, dit Marc Aurèle, place le sien ==dans sa propre conduite==. Les autres peuvent nous juger : nous restons maîtres de ==ce que nous faisons==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Ensemble",
+      "titre": "Faits pour ==coopérer==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Supporter les autres ne veut pas dire les fuir."
+        },
+        {
+          "type": "texte",
+          "texte": "Dans la même pensée, Marc Aurèle rappelle que les hommes sont faits ==pour coopérer==, comme ==les pieds==, ==les mains== ou ==les paupières==. S'en prendre aux autres, c'est aller ==contre la nature==. Le sage vit au milieu des hommes, pas loin d'eux."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Chaque matin, il se disait qu'il croiserait des ingrats et des envieux, et que leurs défauts venaient de leur ignorance, pas de leur méchanceté.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/marc-aurele/"
+      }
+    }
+  ]
+}
