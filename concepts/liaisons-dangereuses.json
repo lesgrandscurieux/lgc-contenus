@@ -1,0 +1,130 @@
+{
+  "id": "liaisons-dangereuses",
+  "revision": 1,
+  "date": "2027-02-19",
+  "rubrique": "Littérature",
+  "accroche": "Les Liaisons dangereuses : de quoi parle vraiment ce roman ?",
+  "phraseBravo": "Promis, ce concept ne cachait aucune manipulation.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "==Les Liaisons dangereuses== : de quoi parle vraiment ce roman ?",
+      "image": "images/liaisons-dangereuses.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Des cartes postales à l'aquarelle, dont l'une porte l'inscription « Les Liaisons dangereuses », à côté d'une plume et d'un encrier",
+      "bandeau": "Le roman de Laclos (1782)"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Le roman",
+      "titre": "Un succès de ==1782==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "C'est l'unique roman de Pierre Choderlos de Laclos."
+        },
+        {
+          "type": "texte",
+          "texte": "Paru en ==1782==, à la veille de la Révolution, il connaît un ==succès immédiat== : la première édition s'épuise vite, et des ==contrefaçons== apparaissent. Le livre se compose de ==175 lettres== échangées entre les personnages."
+        },
+        {
+          "type": "citation",
+          "texte": "Le roman a été adapté au cinéma en 1988 par Stephen Frears, avec Glenn Close et John Malkovich.",
+          "taille": "petite"
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "2 · Les deux libertins",
+      "titre": "Merteuil et ==Valmont==",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Deux libertins : des aristocrates qui font de la séduction un jeu, sans morale ni sentiments."
+        },
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "La marquise de Merteuil",
+              "texte": "Brillante et cynique, elle veut se venger d'un ancien amant.",
+              "icone": "coeur"
+            },
+            {
+              "titre": "Le vicomte de Valmont",
+              "texte": "Séducteur réputé, il collectionne les conquêtes.",
+              "icone": "oeil"
+            },
+            {
+              "titre": "",
+              "texte": "Anciens amants, ils sont désormais complices… et rivaux.",
+              "icone": "boite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Le jeu",
+      "titre": "Deux ==proies==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Chacun a sa cible."
+        },
+        {
+          "type": "texte",
+          "texte": "Valmont veut séduire ==Madame de Tourvel==, une femme mariée, connue pour ==sa vertu==. Merteuil, pour se venger du comte de Gercourt, charge Valmont de corrompre ==Cécile de Volanges==, sa jeune fiancée, à peine sortie du couvent."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · La chute",
+      "titre": "Pris à leur propre ==piège==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Leur complicité finit en guerre ouverte."
+        },
+        {
+          "type": "texte",
+          "texte": "Madame de Tourvel, abandonnée, se retire au couvent et ==y meurt==. Valmont est ==tué en duel== par le chevalier Danceny. Merteuil, démasquée, défigurée par la variole et ruinée, ==doit fuir==. Personne n'en sort indemne."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Ce qu'il montre",
+      "titre": "Un portrait ==cynique==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "« Rien ne m'amuse comme un désespoir amoureux. » (Merteuil, lettre V)"
+        },
+        {
+          "type": "texte",
+          "texte": "Le roman montre une aristocratie où l'amour repose sur ==l'intérêt et la manipulation==. C'est aussi un ==roman psychologique==, où s'affrontent plusieurs conceptions de l'amour : sentiment, ==passion==, ==libertinage==."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Les Liaisons dangereuses suit deux libertins, la marquise de Merteuil et le vicomte de Valmont, qui manipulent leur entourage par jeu et par vengeance, jusqu'à causer leur propre perte.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr/les-liaisons-dangereuses-laclos/"
+      }
+    }
+  ]
+}

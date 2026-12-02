@@ -290,6 +290,15 @@
       "imageRatio": 1.5
     },
     {
+      "id": "liaisons-dangereuses",
+      "revision": 1,
+      "date": "2027-02-19",
+      "rubrique": "Littérature",
+      "accroche": "Les Liaisons dangereuses : de quoi parle vraiment ce roman ?",
+      "image": "images/liaisons-dangereuses.webp",
+      "imageRatio": 1.5
+    },
+    {
       "id": "cafe-eveil",
       "revision": 1,
       "date": "2027-02-20",
