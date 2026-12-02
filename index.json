@@ -2,22 +2,31 @@
   "version": 1,
   "concepts": [
     {
-      "id": "platon-aristote",
-      "revision": 1,
-      "date": "2026-11-04",
-      "rubrique": "Philosophie",
-      "accroche": "Êtes-vous plutôt Platon ou Aristote ?",
-      "image": "images/platon-aristote.webp",
-      "imageRatio": 1.9493
-    },
-    {
       "id": "sommeil",
-      "revision": 1,
-      "date": "2026-11-05",
+      "revision": 2,
+      "date": "2027-01-18",
       "rubrique": "Sciences",
       "accroche": "Pourquoi dormons-nous ?",
       "image": "images/sommeil.webp",
-      "imageRatio": 1.4336
+      "imageRatio": 1.5
+    },
+    {
+      "id": "platon-aristote",
+      "revision": 2,
+      "date": "2027-01-19",
+      "rubrique": "Philosophie",
+      "accroche": "Êtes-vous plutôt Platon ou Aristote ?",
+      "image": "images/platon-aristote.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "temps-relatif",
+      "revision": 1,
+      "date": "2027-01-20",
+      "rubrique": "Sciences",
+      "accroche": "Le temps passe-t-il à la même vitesse pour tout le monde ?",
+      "image": "images/temps-relatif.webp",
+      "imageRatio": 1.5
     }
   ]
 }

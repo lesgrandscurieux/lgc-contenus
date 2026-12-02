@@ -1,7 +1,7 @@
 {
   "id": "sommeil",
-  "revision": 1,
-  "date": "2026-11-05",
+  "revision": 2,
+  "date": "2027-01-18",
   "rubrique": "Sciences",
   "accroche": "Pourquoi dormons-nous ?",
   "phraseBravo": "Vous pouvez faire la sieste l'esprit tranquille : c'est pour la science.",
@@ -11,90 +11,80 @@
       "surtitre": "Un jour, une idée",
       "titre": "Pourquoi ==dormons==-nous ?",
       "image": "images/sommeil.webp",
+      "imageRatio": 1.5,
       "imageDescription": "Un chaton gris endormi sur un oreiller, sous une lune et des étoiles",
-      "bandeau": "Ce que la science en sait (et ce qu'elle ignore encore)",
-      "imageRatio": 1.4336
+      "bandeau": "Ce que la science en sait, et ce qu'elle ignore encore"
     },
     {
       "type": "idee",
       "miseEnPage": "surlignage",
-      "surtitre": "1 · Un mystère tenace",
-      "titre": "Un tiers de ==notre vie==",
+      "surtitre": "1 · Un pari risqué",
+      "titre": "Dormir, un ==danger== ?",
       "blocs": [
         {
           "type": "accroche",
-          "texte": "Nous passons environ un tiers de notre vie à dormir."
+          "texte": "Huit heures sans surveiller les prédateurs : pour l'évolution, dormir semble absurde."
         },
         {
           "type": "texte",
-          "texte": "Pendant ce temps, on ne mange pas, on ne surveille pas les dangers. Pour un animal, c'est ==un vrai risque==."
-        },
-        {
-          "type": "texte",
-          "texte": "Pourtant, presque toutes les espèces étudiées dorment. Si l'évolution l'a gardé, c'est qu'il sert à ++quelque chose d'essentiel++."
+          "texte": "Et pourtant, ==tous les animaux étudiés== dorment, des mammifères aux insectes. Si le sommeil a traversé des millions d'années d'évolution, c'est qu'il rapporte ==plus qu'il ne coûte==."
         }
       ]
     },
     {
       "type": "idee",
       "miseEnPage": "schema",
-      "surtitre": "2 · Une nuit en cycles",
-      "titre": "Le sommeil a un ==rythme==",
-      "blocs": [
-        {
-          "type": "texte",
-          "texte": "Une nuit se découpe en 4 à 6 cycles d'environ 90 minutes. Chaque cycle enchaîne trois étapes."
-        },
-        {
-          "type": "flux",
-          "cases": [
-            {
-              "titre": "Sommeil léger",
-              "texte": "On s'endort, on se réveille encore facilement.",
-              "icone": "lune"
-            },
-            {
-              "titre": "Sommeil profond",
-              "texte": "Le corps récupère. Il est très difficile de nous réveiller.",
-              "icone": "coeur"
-            },
-            {
-              "titre": "Sommeil paradoxal",
-              "texte": "Le cerveau s'active, les yeux bougent, on rêve.",
-              "icone": "oeil"
-            }
-          ]
-        },
-        {
-          "type": "citation",
-          "texte": "« Paradoxal », car le cerveau s'agite alors que le corps est immobile. Le nom vient du Français Michel Jouvet, en 1959.",
-          "taille": "petite"
-        }
-      ]
-    },
-    {
-      "type": "idee",
-      "miseEnPage": "schema",
-      "surtitre": "3 · À quoi ça sert ?",
-      "titre": "Trois ==chantiers== de nuit",
+      "surtitre": "2 · Pourquoi a-t-on sommeil le soir ?",
+      "titre": "Deux ==signaux== qui se rejoignent",
       "blocs": [
         {
           "type": "blocs",
           "cases": [
             {
-              "titre": "Réparer le corps",
-              "texte": "L'hormone de croissance est surtout libérée pendant le sommeil profond. Les défenses immunitaires en profitent aussi.",
-              "icone": "coeur"
+              "titre": "L'horloge interne",
+              "texte": "Réglée par la lumière, elle fait monter la mélatonine, l'hormone du sommeil, en soirée.",
+              "icone": "lune"
             },
             {
-              "titre": "Trier les souvenirs",
-              "texte": "Le cerveau rejoue la journée et range ce qui mérite d'être retenu.",
+              "titre": "La pression de sommeil",
+              "texte": "Elle grandit à chaque heure passée éveillé.",
+              "icone": "oeil"
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "texte": "Quand les deux signaux convergent, on s'endort."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "3 · Le cerveau au travail",
+      "titre": "Le grand ==tri== de la nuit",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Quand on dort, le cerveau ne s'éteint pas : il est très actif."
+        },
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "Trier",
+              "texte": "En sommeil lent profond, il garde les souvenirs importants (un apprentissage, une émotion) et efface les détails inutiles.",
               "icone": "boite"
             },
             {
-              "titre": "Réguler les émotions",
-              "texte": "Après une mauvaise nuit, on réagit plus fort au stress.",
-              "icone": "sourire"
+              "titre": "Régler",
+              "texte": "Il renforcerait ou affaiblirait ses connexions selon leur utilité.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "Nettoyer",
+              "texte": "Un système de nettoyage évacuerait une partie de ses déchets. Une piste encore débattue.",
+              "icone": "coeur"
             }
           ]
         }
@@ -103,49 +93,44 @@
     {
       "type": "idee",
       "miseEnPage": "surlignage",
-      "surtitre": "4 · Sans sommeil",
-      "titre": "Comme un ==verre de trop==",
+      "surtitre": "4 · Le corps au travail",
+      "titre": "Une nuit de ==réparation==",
       "blocs": [
         {
           "type": "accroche",
-          "texte": "Rester éveillé 24 heures, c'est comme conduire avec 1 g d'alcool par litre de sang."
+          "texte": "Pendant que vous dormez, votre corps fait l'entretien."
         },
         {
           "type": "texte",
-          "texte": "C'est ce qu'a mesuré une étude australienne en 1997 sur ==les temps de réaction==. La fatigue ne se voit pas toujours, mais elle ralentit le cerveau autant ++qu'un verre de trop++."
-        },
-        {
-          "type": "encart",
-          "titre": "Le record de Randy Gardner",
-          "texte": "En 1964, ce lycéen américain est resté éveillé 11 jours. À la fin, il avait du mal à parler et à se concentrer.",
-          "couleur": "lilas"
+          "texte": "En sommeil profond, il libère ==l'hormone de croissance==, qui aide à régénérer les cellules et à cicatriser. Il produit aussi des ==cytokines==, des protéines qui combattent les infections. Bien dormir, c'est ==renforcer ses défenses==."
         }
       ]
     },
     {
       "type": "idee",
       "miseEnPage": "surlignage",
-      "surtitre": "5 · Ce qu'on ne sait pas",
-      "titre": "Une énigme ==ouverte==",
+      "surtitre": "5 · Sans sommeil",
+      "titre": "Vital, ==vraiment== ?",
       "blocs": [
         {
           "type": "accroche",
-          "texte": "Le sommeil sert à tout… et les chercheurs ne savent pas encore à quoi d'abord."
+          "texte": "Une seule nuit blanche, et le cerveau tourne déjà au ralenti."
         },
         {
           "type": "texte",
-          "texte": "Chaque piste explique une partie du mystère, ==aucune ne l'explique en entier==."
+          "texte": "Dès une nuit blanche, ==la concentration, la mémoire et la maîtrise des émotions== baissent. Après deux ou trois jours, des ==hallucinations== sont fréquentes. Chez l'animal, une privation totale finit par être ==mortelle==."
         },
         {
-          "type": "texte",
-          "texte": "Le chercheur américain Allan Rechtschaffen résumait ainsi : « Si le sommeil ne remplit pas une fonction absolument vitale, c'est la plus grande erreur que l'évolution ait jamais commise. »"
+          "type": "citation",
+          "texte": "Chez la mouche, on a trouvé en 2020 ce qui tue : des molécules toxiques qui s'accumulent… dans l'intestin.",
+          "taille": "petite"
         }
       ]
     },
     {
       "type": "retenir",
-      "texte": "Dormir n'est pas une pause : c'est un ==travail==. Le corps se répare, le cerveau fait le tri.",
-      "complement": "Mais la science n'a pas encore percé tous ses secrets.",
+      "texte": "Dormir n'est pas une pause, c'est un ==travail== : le cerveau trie les souvenirs, le corps se répare et renforce ses défenses.",
+      "complement": "Mais pourquoi presque tous les animaux dorment, la science ne le sait pas encore tout à fait.",
       "lectures": [],
       "lien": {
         "texte": "Lire l'article sur Les Grands Curieux",

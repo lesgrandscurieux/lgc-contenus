@@ -1,0 +1,124 @@
+{
+  "id": "temps-relatif",
+  "revision": 1,
+  "date": "2027-01-20",
+  "rubrique": "Sciences",
+  "accroche": "Le temps passe-t-il à la même vitesse pour tout le monde ?",
+  "phraseBravo": "Rassurez-vous : à la vitesse où vous avez lu, votre montre n'a pas pris de retard.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Le ==temps== passe-t-il à la même vitesse pour tout le monde ?",
+      "image": "images/temps-relatif.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Une montre à gousset ancienne et un sablier posés sur du sable",
+      "bandeau": "Ce qu'Einstein a compris en 1905"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "1 · Tout est relatif",
+      "titre": "Une balle dans un ==train==",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Un train roule à 100 km/h. À bord, vous lancez une balle à 5 km/h."
+        },
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "Vous, dans le train",
+              "texte": "La balle va à 5 km/h.",
+              "icone": "sourire"
+            },
+            {
+              "titre": "Quelqu'un sur le quai",
+              "texte": "Elle va à 105 km/h.",
+              "icone": "oeil"
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "texte": "Une vitesse dépend du point de vue, ce qu'on appelle le référentiel."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · L'exception",
+      "titre": "La lumière ne joue pas le ==jeu==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Elle va toujours à la même vitesse, quoi qu'il arrive."
+        },
+        {
+          "type": "texte",
+          "texte": "Près de ==300 000 km par seconde== dans le vide, que l'on soit immobile ou à bord d'une fusée. Une fusée à 200 000 km/s qui allume un phare ne voit pas sa lumière filer à 500 000 km/s : vue de l'extérieur, elle va ==toujours à 300 000 km/s==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · La conséquence",
+      "titre": "Le temps ==ralentit==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Si la vitesse de la lumière ne change pas, c'est le temps qui doit changer."
+        },
+        {
+          "type": "texte",
+          "texte": "C'est l'idée d'Einstein en 1905 : plus un objet va vite, plus ==le temps passe lentement pour lui==, par rapport à un observateur immobile. C'est la ==dilatation du temps==. L'effet devient spectaculaire ==près de la vitesse de la lumière==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · La preuve",
+      "titre": "Des horloges ==en avion==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En 1971, on a mis Einstein à l'épreuve."
+        },
+        {
+          "type": "texte",
+          "texte": "Deux chercheurs américains embarquent des ==horloges atomiques== dans des avions de ligne. À leur retour, elles n'indiquent plus ==la même heure== que celles restées au sol. L'écart est infime, mais il est là : le temps ==ne s'écoule pas pareil pour tous==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Et les longueurs ?",
+      "titre": "Plus court, ==aussi==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Le temps n'est pas le seul à changer."
+        },
+        {
+          "type": "texte",
+          "texte": "Vu de l'extérieur, un objet très rapide paraît aussi ==plus court==, dans le sens de son mouvement. C'est la ==contraction des longueurs==. Une fusée lancée près de la vitesse de la lumière serait mesurée plus courte par un observateur resté sur Terre."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Le temps n'est pas le même pour tout le monde : il dépend de la vitesse à laquelle on se déplace.",
+      "complement": "Ce n'est pas qu'une théorie : on l'a mesuré.",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr"
+      }
+    }
+  ]
+}

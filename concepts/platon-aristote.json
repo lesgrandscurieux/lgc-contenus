@@ -1,7 +1,7 @@
 {
   "id": "platon-aristote",
-  "revision": 1,
-  "date": "2026-11-04",
+  "revision": 2,
+  "date": "2027-01-19",
   "rubrique": "Philosophie",
   "accroche": "Êtes-vous plutôt Platon ou Aristote ?",
   "phraseBravo": "Platon serait fier de vous. Aristote aussi… mais il voudrait d'abord vérifier.",
@@ -11,9 +11,9 @@
       "surtitre": "Un jour, une idée",
       "titre": "Êtes-vous plutôt ==Platon== ou ==Aristote== ?",
       "image": "images/platon-aristote.webp",
-      "imageDescription": "Platon et Aristote, détail de L'École d'Athènes de Raphaël",
-      "bandeau": "Le rêveur ou le terre-à-terre ?",
-      "imageRatio": 1.9493
+      "imageRatio": 1.5,
+      "imageDescription": "Platon, le doigt levé vers le ciel, et Aristote, la main tendue vers la terre, d'après L'École d'Athènes de Raphaël",
+      "bandeau": "La tête dans les Idées ou les pieds sur terre ?"
     },
     {
       "type": "idee",
@@ -23,63 +23,48 @@
       "blocs": [
         {
           "type": "texte",
-          "texte": "Aristote entre dans l'école de Platon à 17 ans. Il n'en partira qu'à la mort de son maître."
+          "texte": "Aristote passe vingt ans auprès de Platon… avant de le contredire."
         },
         {
           "type": "frise",
           "etapes": [
             {
-              "date": "Vers 387 av. J.-C.",
-              "texte": "Platon fonde l'Académie à Athènes."
+              "date": "Vers 428 av. J.-C.",
+              "texte": "Naissance de Platon."
+            },
+            {
+              "date": "384",
+              "texte": "Naissance d'Aristote."
             },
             {
               "date": "367",
-              "texte": "Aristote devient son élève."
+              "texte": "À 17 ans, Aristote entre à l'Académie de Platon, à Athènes."
             },
             {
-              "date": "347",
-              "texte": "Mort de Platon. Aristote quitte l'Académie."
+              "date": "348",
+              "texte": "Mort de Platon ; Aristote quitte l'Académie."
             },
             {
               "date": "335",
-              "texte": "Il fonde sa propre école, le Lycée."
+              "texte": "Aristote fonde sa propre école, le Lycée."
             }
           ]
-        },
-        {
-          "type": "citation",
-          "texte": "« Platon m'est cher, mais la vérité m'est plus chère. »",
-          "legende": "Formule que la tradition prête à Aristote"
         }
       ]
     },
     {
       "type": "idee",
-      "miseEnPage": "schema",
+      "miseEnPage": "surlignage",
       "surtitre": "2 · Platon",
       "titre": "La vérité est ==ailleurs==",
       "blocs": [
         {
-          "type": "texte",
-          "texte": "Pour Platon, il existe deux mondes."
+          "type": "accroche",
+          "texte": "Ce que nous voyons n'est qu'une copie."
         },
         {
-          "type": "flux",
-          "cases": [
-            {
-              "titre": "Le monde des Idées",
-              "texte": "Parfait, éternel. L'Idée de cheval ne vieillit jamais.",
-              "icone": "etoile"
-            },
-            {
-              "titre": "Le monde sensible",
-              "texte": "Ce que l'on voit. Les chevaux naissent, vieillissent, meurent.",
-              "icone": "oeil"
-            }
-          ],
-          "liens": [
-            "est imparfaitement copié par"
-          ]
+          "type": "texte",
+          "texte": "Pour Platon, il existe un ==monde des Idées==, parfait et éternel. Les choses qui nous entourent n'en sont que des ==copies imparfaites==, qui changent et disparaissent. Pour atteindre la vérité, il faut donc dépasser ce que montrent nos sens et ==contempler les Idées== par la raison."
         }
       ]
     },
@@ -95,51 +80,15 @@
         },
         {
           "type": "texte",
-          "texte": "Pour Aristote, la forme d'une chose n'existe pas à part : elle est ==dans la chose elle-même==."
-        },
-        {
-          "type": "texte",
-          "texte": "Pour connaître le monde, il faut donc ++l'observer++."
-        },
-        {
-          "type": "encart",
-          "titre": "Un des premiers naturalistes",
-          "texte": "Il classe des centaines d'espèces animales et suit, jour après jour, le développement d'un embryon de poulet.",
-          "couleur": "bleu"
-        }
-      ]
-    },
-    {
-      "type": "idee",
-      "miseEnPage": "surlignage",
-      "surtitre": "4 · Un geste qui résume tout",
-      "titre": "Le ciel ==ou== la terre",
-      "blocs": [
-        {
-          "type": "accroche",
-          "texte": "Un doigt vers le haut, une main vers le bas."
-        },
-        {
-          "type": "image",
-          "image": "images/platon-aristote.webp",
-          "imageDescription": "Platon montre le ciel, Aristote tend la main vers le sol, détail de L'École d'Athènes",
-          "imageRatio": 1.9493
-        },
-        {
-          "type": "texte",
-          "texte": "Vers 1510, Raphaël peint _L'École d'Athènes_. Platon pointe le ciel : ==le monde des Idées==. Aristote tend la main vers le sol : ++le monde réel++."
-        },
-        {
-          "type": "texte",
-          "texte": "En un geste, deux façons de chercher la vérité."
+          "texte": "Aristote critique son maître : l'essence d'une chose ==n'existe pas à part==, elle est dans la chose elle-même. Pour comprendre le monde, il faut donc ==l'observer== et ==le classer==. On appellera plus tard cette démarche l'empirisme : partir de l'expérience."
         }
       ]
     },
     {
       "type": "idee",
       "miseEnPage": "schema",
-      "surtitre": "5 · Et dans la cité ?",
-      "titre": "L'idéal ==ou== le possible",
+      "surtitre": "4 · Deux façons de vivre",
+      "titre": "Savoir le bien ==ou== le pratiquer ?",
       "blocs": [
         {
           "type": "tableau",
@@ -147,15 +96,15 @@
             {
               "titre": "Platon",
               "lignes": [
-                "Imagine une **cité idéale**, dans _La République_.",
-                "Confie le pouvoir aux **philosophes-rois**."
+                "**Être vertueux** : connaître le Bien suffit pour bien agir.",
+                "**La cité** : une cité idéale gouvernée par des philosophes-rois."
               ]
             },
             {
               "titre": "Aristote",
               "lignes": [
-                "Aurait fait étudier les **constitutions de 158 cités**.",
-                "Cherche le **meilleur régime possible**, pas le parfait."
+                "**Être vertueux** : la vertu est une habitude, qui s'acquiert en pratiquant.",
+                "**La cité** : cette cité idéale cherche trop l'unité, et s'affaiblirait."
               ]
             }
           ]
@@ -163,13 +112,26 @@
       ]
     },
     {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Ce qui les rapproche",
+      "titre": "La ==raison== pour guide",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Opposés, mais pas ennemis."
+        },
+        {
+          "type": "texte",
+          "texte": "Tous deux font de ==la connaissance== la clé d'une vie réussie, et de ==la raison== l'outil pour l'atteindre. Tous deux cherchent aussi comment organiser ==une société juste==. Ils divergent sur le chemin, pas sur le but."
+        }
+      ]
+    },
+    {
       "type": "retenir",
       "texte": "Platon cherche la vérité ==au-delà== de ce que l'on voit. Aristote la cherche ==dans== ce que l'on voit.",
-      "complement": "Ce désaccord traverse toute l'histoire de la pensée : on le retrouve, 2 000 ans plus tard, entre rationalistes et empiristes.",
-      "lectures": [
-        "Platon, _La République_, livre VII",
-        "Aristote, _Éthique à Nicomaque_"
-      ],
+      "complement": "",
+      "lectures": [],
       "lien": {
         "texte": "Lire l'article sur Les Grands Curieux",
         "url": "https://lesgrandscurieux.fr"
