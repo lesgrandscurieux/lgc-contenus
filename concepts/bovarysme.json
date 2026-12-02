@@ -1,0 +1,122 @@
+{
+  "id": "bovarysme",
+  "revision": 1,
+  "date": "2027-01-22",
+  "rubrique": "Littérature",
+  "accroche": "Êtes-vous atteint de bovarysme ?",
+  "phraseBravo": "Et pour une fois, la réalité valait mieux que le rêve.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Êtes-vous atteint de ==bovarysme== ?",
+      "image": "images/bovarysme.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Une jeune femme en blazer lève les yeux vers un nuage de pluie au-dessus d'elle",
+      "bandeau": "Le mal d'Emma Bovary"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Le mot",
+      "titre": "Rêver une ==autre vie==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Le bovarysme, c'est se rêver autre que l'on est."
+        },
+        {
+          "type": "texte",
+          "texte": "Le mot est forgé en ==1892== par le philosophe ==Jules de Gaultier==. Il désigne un sentiment d'insatisfaction : la tendance à ==s'imaginer un autre destin== et à fuir dans l'imaginaire une vie jugée trop banale."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · L'héroïne",
+      "titre": "Qui est ==Emma== ?",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Une jeune Normande qui s'ennuie."
+        },
+        {
+          "type": "texte",
+          "texte": "Emma Rouault épouse ==Charles Bovary==, un modeste officier de santé de province. Lui est heureux ; elle, très vite, ==s'ennuie==. Un soir de bal au château, le luxe et une danse avec un vicomte la marquent pour longtemps. Sa vie ordinaire lui paraît désormais ==insupportable==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "3 · Les fuites d'Emma",
+      "titre": "S'==évader== à tout prix",
+      "blocs": [
+        {
+          "type": "frise",
+          "etapes": [
+            {
+              "date": "Les romans",
+              "texte": "Elle lit pour rêver la vie qu'elle aurait dû avoir."
+            },
+            {
+              "date": "Les amants",
+              "texte": "Rodolphe, puis Léon."
+            },
+            {
+              "date": "Les dépenses",
+              "texte": "De beaux objets, achetés à crédit."
+            },
+            {
+              "date": "La chute",
+              "texte": "Ruinée et abandonnée, elle s'empoisonne à l'arsenic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "4 · Pourquoi c'est nouveau",
+      "titre": "Dans la ==tête== d'Emma",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Le lecteur ne regarde pas Emma : il pense avec elle."
+        },
+        {
+          "type": "texte",
+          "texte": "Flaubert nous fait entrer dans ==la conscience== de son héroïne. Et cette conscience est ==ordinaire==, voire banale. Le roman ne nous fait pas fuir le réel : il nous y ==plonge==. Maupassant y voyait « la vie elle-même apparue »."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Et vous ?",
+      "titre": "Un mal ==bien actuel==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Qui n'a jamais rêvé d'une vie plus brillante ?"
+        },
+        {
+          "type": "texte",
+          "texte": "Le bovarysme n'est pas une maladie, c'est ==une tendance== que tout le monde connaît. Elle devient un piège quand le rêve sert à ==fuir sa vie== plutôt qu'à la changer. C'est tout le drame d'Emma."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Le bovarysme, c'est se rêver autre que l'on est, comme Emma Bovary, qui fuit l'ennui jusqu'à se perdre.",
+      "complement": "",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr"
+      }
+    }
+  ]
+}

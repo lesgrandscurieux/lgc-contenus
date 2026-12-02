@@ -27,6 +27,42 @@
       "accroche": "Le temps passe-t-il à la même vitesse pour tout le monde ?",
       "image": "images/temps-relatif.webp",
       "imageRatio": 1.5
+    },
+    {
+      "id": "epicurien",
+      "revision": 1,
+      "date": "2027-01-21",
+      "rubrique": "Philosophie",
+      "accroche": "Être épicurien, est-ce profiter de tout ?",
+      "image": "images/epicurien.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "bovarysme",
+      "revision": 1,
+      "date": "2027-01-22",
+      "rubrique": "Littérature",
+      "accroche": "Êtes-vous atteint de bovarysme ?",
+      "image": "images/bovarysme.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "sel-glace",
+      "revision": 1,
+      "date": "2027-01-23",
+      "rubrique": "Sciences",
+      "accroche": "Pourquoi le sel fait-il fondre la glace ?",
+      "image": "images/sel-glace.webp",
+      "imageRatio": 1.5
+    },
+    {
+      "id": "femmes-scientifiques",
+      "revision": 1,
+      "date": "2027-01-24",
+      "rubrique": "Sciences",
+      "accroche": "Pourquoi connaît-on si peu de femmes scientifiques ?",
+      "image": "images/femmes-scientifiques.webp",
+      "imageRatio": 1.5
     }
   ]
 }

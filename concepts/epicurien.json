@@ -1,0 +1,137 @@
+{
+  "id": "epicurien",
+  "revision": 1,
+  "date": "2027-01-21",
+  "rubrique": "Philosophie",
+  "accroche": "Être épicurien, est-ce profiter de tout ?",
+  "phraseBravo": "Épicure approuverait : un plaisir simple, sans excès, et zéro trouble.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Être ==épicurien==, est-ce profiter de tout ?",
+      "image": "images/epicurien.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Dessins roses de cocktails, d'un cotillon et d'une boule à facettes, sous une étoile dorée",
+      "bandeau": "Ce que disait vraiment Épicure"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Le sens courant",
+      "titre": "Un ==bon vivant== ?",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Aujourd'hui, un épicurien aime les plaisirs de la table."
+        },
+        {
+          "type": "texte",
+          "texte": "C'est presque ==l'inverse== de ce que pensait Épicure. Le philosophe grec prônait ==la sobriété== et se méfiait des excès. Le mot a gardé l'idée de plaisir, mais ==perdu tout le reste==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "2 · Le Jardin",
+      "titre": "Une école ==ouverte à tous==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Vers 306 av. J.-C., Épicure achète un terrain à Athènes."
+        },
+        {
+          "type": "texte",
+          "texte": "Il y fonde son école, ==le Jardin==. Fait rare à l'époque, il y accueille ==tout le monde==, quelle que soit la condition sociale : esclaves et prostituées y sont les bienvenus. Il y enseignera ==jusqu'à la fin de sa vie==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "3 · Le but",
+      "titre": "La paix de l'==âme==",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "Pour Épicure, être heureux, c'est ne plus être troublé."
+        },
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "L'ataraxie",
+              "texte": "Aucun trouble dans l'âme.",
+              "icone": "sourire"
+            },
+            {
+              "titre": "L'aponie",
+              "texte": "Aucune douleur dans le corps.",
+              "icone": "coeur"
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "texte": "Les deux réunis, c'est le bonheur."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "4 · Deux plaisirs",
+      "titre": "Le plaisir ==au repos==",
+      "blocs": [
+        {
+          "type": "tableau",
+          "colonnes": [
+            {
+              "titre": "Le plaisir en mouvement",
+              "lignes": [
+                "Rapide et passager, à surveiller."
+              ]
+            },
+            {
+              "titre": "Le plaisir au repos",
+              "lignes": [
+                "Calme et durable, à rechercher."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "texte",
+          "texte": "Le plaisir que vise Épicure, c'est d'abord ne pas souffrir."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · La méthode",
+      "titre": "Trier ses ==désirs==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Un verre de bon vin, oui. La bouteille entière, non."
+        },
+        {
+          "type": "texte",
+          "texte": "Épicure ne demande pas de renoncer au plaisir, mais de ==choisir ses désirs== : satisfaire ceux qui sont faciles à combler, se méfier de ceux qui ==n'ont pas de limite==, comme la richesse ou la gloire."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Être épicurien, au sens d'Épicure, ce n'est pas profiter de tout : c'est ne pas souffrir et ne pas être troublé.",
+      "complement": "Le secret : trier ses désirs.",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr"
+      }
+    }
+  ]
+}

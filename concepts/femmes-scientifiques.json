@@ -1,0 +1,130 @@
+{
+  "id": "femmes-scientifiques",
+  "revision": 1,
+  "date": "2027-01-24",
+  "rubrique": "Sciences",
+  "accroche": "Pourquoi connaît-on si peu de femmes scientifiques ?",
+  "phraseBravo": "Et ce concept-là, on vous le crédite entièrement.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Pourquoi connaît-on si peu de ==femmes== scientifiques ?",
+      "image": "images/femmes-scientifiques.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Photos en noir et blanc d'une astronaute souriante et d'une chercheuse penchée sur un microscope, autour d'une molécule colorée",
+      "bandeau": "L'effet Matilda"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Un idéal",
+      "titre": "Juste, ==en théorie==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En science, seuls les résultats devraient compter."
+        },
+        {
+          "type": "texte",
+          "texte": "Peu importe qui les produit : chacun devrait être reconnu pour son travail. Mais la science est faite par des humains, et elle ==hérite de leurs biais==. La gloire revient souvent à ==quelques noms==, pendant que d'autres restent dans l'ombre."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "2 · L'effet Matthieu",
+      "titre": "Plus on est connu, plus on ==gagne==",
+      "blocs": [
+        {
+          "type": "texte",
+          "texte": "En 1968, le sociologue Robert K. Merton décrit un cercle."
+        },
+        {
+          "type": "texte",
+          "texte": "++Célèbre++ → ++plus cité++ → ++plus de prix++ → ++encore plus célèbre++"
+        },
+        {
+          "type": "texte",
+          "texte": "Les collègues, eux, tombent dans l'oubli."
+        },
+        {
+          "type": "citation",
+          "texte": "Le nom vient de l'Évangile selon Matthieu : « Car à celui qui a il sera donné ».",
+          "taille": "petite"
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · L'effet Matilda",
+      "titre": "Encore pire pour les ==femmes==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "En 1993, l'historienne Margaret Rossiter pousse l'analyse plus loin."
+        },
+        {
+          "type": "texte",
+          "texte": "L'effet Matthieu pèse ==encore plus lourd== sur les femmes : leurs travaux sont ==oubliés== ou ==attribués à des hommes==. Un exemple : un grand dictionnaire biographique des scientifiques, publié de 1970 à 1980, compte environ 2 000 entrées… dont ==25 femmes==."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "4 · Quelques oubliées",
+      "titre": "Des noms ==à retenir==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "Rosalind Franklin",
+              "texte": "Ses clichés de l'ADN ont servi à Watson et Crick, prix Nobel en 1962.",
+              "icone": "oeil"
+            },
+            {
+              "titre": "Lise Meitner",
+              "texte": "Elle a aidé à expliquer la fission nucléaire ; le Nobel de chimie 1944 est allé à Otto Hahn seul.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "Marthe Gautier",
+              "texte": "Elle a participé à la découverte de la trisomie 21, longtemps attribuée au seul Jérôme Lejeune.",
+              "icone": "coeur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "5 · Pourquoi « Matilda » ?",
+      "titre": "Un nom en ==hommage==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Matilda Joslyn Gage avait tout vu dès le XIXe siècle."
+        },
+        {
+          "type": "texte",
+          "texte": "Cette féministe américaine constatait déjà que plus les femmes travaillaient, ==plus les hommes autour d'elles en profitaient==. Et le phénomène ==n'a pas disparu== : en 2022, une étude de Nature montre que les femmes sont ==moins souvent créditées== que les hommes pour les travaux auxquels elles contribuent."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "L'effet Matilda : les découvertes des femmes scientifiques ont souvent été oubliées ou attribuées à des hommes.",
+      "complement": "Le phénomène existe encore aujourd'hui.",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr"
+      }
+    }
+  ]
+}

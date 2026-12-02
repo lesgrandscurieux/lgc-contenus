@@ -1,0 +1,89 @@
+{
+  "id": "sel-glace",
+  "revision": 1,
+  "date": "2027-01-23",
+  "rubrique": "Sciences",
+  "accroche": "Pourquoi le sel fait-il fondre la glace ?",
+  "phraseBravo": "Vous ne regarderez plus jamais une saleuse de la même façon.",
+  "slides": [
+    {
+      "type": "couverture",
+      "surtitre": "Un jour, une idée",
+      "titre": "Pourquoi le ==sel== fait-il fondre la glace ?",
+      "image": "images/sel-glace.webp",
+      "imageRatio": 1.5,
+      "imageDescription": "Une salière verse du sel sur un glaçon qui fond, à côté de deux glaçons intacts, à l'aquarelle",
+      "bandeau": "Le secret des routes en hiver"
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "1 · Le principe",
+      "titre": "Geler ==plus bas==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "L'eau pure gèle à 0 °C. L'eau salée, non."
+        },
+        {
+          "type": "texte",
+          "texte": "Le sel ==abaisse la température== à laquelle l'eau gèle. L'eau salée peut ainsi rester liquide ==à plusieurs degrés sous zéro==. Sur une route gelée, la glace se remet donc à fondre."
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "schema",
+      "surtitre": "2 · Le mécanisme",
+      "titre": "Des ions qui ==gênent==",
+      "blocs": [
+        {
+          "type": "blocs",
+          "cases": [
+            {
+              "titre": "",
+              "texte": "À 0 °C, la surface de la glace est en équilibre : des molécules d'eau s'en détachent, d'autres s'y accrochent.",
+              "icone": "boite"
+            },
+            {
+              "titre": "",
+              "texte": "Le sel se dissout dans la fine pellicule d'eau et se sépare en ions sodium et chlorure.",
+              "icone": "etoile"
+            },
+            {
+              "titre": "",
+              "texte": "Ces ions empêchent les molécules d'eau de s'accrocher : la glace fond, et l'eau libérée dissout encore du sel.",
+              "icone": "coeur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "idee",
+      "miseEnPage": "surlignage",
+      "surtitre": "3 · Les limites",
+      "titre": "Pas en dessous de ==-21 °C==",
+      "blocs": [
+        {
+          "type": "accroche",
+          "texte": "Le sel n'est pas magique."
+        },
+        {
+          "type": "texte",
+          "texte": "Plus on en met, plus le point de congélation baisse, mais ==jamais sous -21 °C environ==. Sur la route, il devient même ==peu efficace dès -8 à -10 °C==. On utilise alors d'autres produits, comme ==le chlorure de calcium==."
+        }
+      ]
+    },
+    {
+      "type": "retenir",
+      "texte": "Le sel empêche l'eau de geler à 0 °C : ses ions gênent les molécules d'eau qui veulent s'accrocher à la glace.",
+      "complement": "Mais il a ses limites : environ -21 °C.",
+      "lectures": [],
+      "lien": {
+        "texte": "Lire l'article sur Les Grands Curieux",
+        "url": "https://lesgrandscurieux.fr"
+      }
+    }
+  ]
+}
