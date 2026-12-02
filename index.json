@@ -307,5 +307,13 @@
       "image": "images/cafe-eveil.webp",
       "imageRatio": 1.5
     }
+  ],
+  "revisions": [
+    {
+      "date": "2027-02-21",
+      "concept": "sommeil",
+      "question": "Pourquoi dormons-nous ?",
+      "reponse": "Pour trier nos souvenirs, réparer le corps et renforcer nos défenses, même si la raison première qui fait dormir presque tous les animaux reste en partie un mystère."
+    }
   ]
 }
