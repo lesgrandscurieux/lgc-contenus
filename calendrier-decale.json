@@ -1,0 +1,42 @@
+{
+  "decalage": -42,
+  "concepts": {
+    "sommeil": "2026-12-07",
+    "platon-aristote": "2026-12-08",
+    "temps-relatif": "2026-12-09",
+    "epicurien": "2026-12-10",
+    "bovarysme": "2026-12-11",
+    "sel-glace": "2026-12-12",
+    "femmes-scientifiques": "2026-12-13",
+    "sirene-pompiers": "2026-12-14",
+    "marc-aurele-journal": "2026-12-15",
+    "avion-voler": "2026-12-16",
+    "reve-descartes": "2026-12-17",
+    "horla-folie": "2026-12-18",
+    "perle-huitre": "2026-12-19",
+    "epictete-tourments": "2026-12-20",
+    "vide-vraiment-vide": "2026-12-21",
+    "democratie-liberte": "2026-12-22",
+    "dormir-sans-cerveau": "2026-12-23",
+    "monde-des-idees": "2026-12-24",
+    "apollinaire-ponctuation": "2026-12-25",
+    "oignon-larmes": "2026-12-26",
+    "gps-relativite": "2026-12-27",
+    "eau-douce": "2026-12-28",
+    "obeir-aux-lois": "2026-12-29",
+    "trotula": "2026-12-30",
+    "epicure-mort": "2026-12-31",
+    "bagnard-maire": "2027-01-01",
+    "chair-de-poule": "2027-01-02",
+    "marc-aurele-autres": "2027-01-03",
+    "terre-en-un-jour": "2027-01-04",
+    "pari-pascal": "2027-01-05",
+    "trompettistes-train": "2027-01-06",
+    "malin-genie": "2027-01-07",
+    "liaisons-dangereuses": "2027-01-08",
+    "cafe-eveil": "2027-01-09"
+  },
+  "revisions": [
+    "2027-01-10"
+  ]
+}
