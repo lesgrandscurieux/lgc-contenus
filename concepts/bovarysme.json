@@ -1,6 +1,6 @@
 {
   "id": "bovarysme",
-  "revision": 3,
+  "revision": 4,
   "date": "2026-12-11",
   "rubrique": "Littérature",
   "accroche": "Êtes-vous atteint de bovarysme ?",
@@ -27,7 +27,7 @@
         },
         {
           "type": "texte",
-          "texte": "Le mot est forgé en ==1892== par le philosophe ==Jules de Gaultier==. Il désigne un sentiment d'insatisfaction : la tendance à ==s'imaginer un autre destin== et à fuir dans l'imaginaire une vie jugée trop banale."
+          "texte": "Le mot vient d'==Emma Bovary==, l'héroïne de Flaubert. Il est forgé en ==1892== par le philosophe ==Jules de Gaultier==. Il désigne la tendance à ==s'imaginer un autre destin== et à fuir dans l'imaginaire une vie jugée trop banale."
         }
       ]
     },
@@ -39,11 +39,11 @@
       "blocs": [
         {
           "type": "accroche",
-          "texte": "Une jeune Normande qui s'ennuie."
+          "texte": "Emma est l'héroïne de Madame Bovary, le roman de Gustave Flaubert publié en 1857."
         },
         {
           "type": "texte",
-          "texte": "Emma Rouault épouse ==Charles Bovary==, un modeste officier de santé de province. Lui est heureux ; elle, très vite, ==s'ennuie==. Un soir de bal au château, le luxe et une danse avec un vicomte la marquent pour longtemps. Sa vie ordinaire lui paraît désormais ==insupportable==."
+          "texte": "Cette jeune Normande épouse ==Charles Bovary==, un modeste médecin de campagne. Lui est heureux ; elle, très vite, ==s'ennuie==. Un soir de bal au château, le luxe et une danse avec un vicomte la marquent. Sa vie ordinaire lui paraît désormais ==insupportable==."
         }
       ]
     },
